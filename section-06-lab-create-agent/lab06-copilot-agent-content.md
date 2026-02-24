@@ -2,7 +2,7 @@
 
 ### Getting Started ###
 
-Open the [lab06-instructions-CreateAnAgentic.pdf](lab06-instructions-CreateAnAgentic.pdf) PDF document for step by step instructions with screenshots for this lab. 
+Open the [lab06-instructions-CreateAnAgent.pdf](lab06-instructions-CreateAnAgent.pdf) PDF document for step by step instructions with screenshots for this lab. 
 
 ---
 
