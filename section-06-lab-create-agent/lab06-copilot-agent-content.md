@@ -2,7 +2,7 @@
 
 ### Getting Started ###
 
-Open the [SO-AI-Lab6-Agentic-AI.pdf](SO-AI-Lab6-Agentic-AI.pdf) PDF document for step by step instructions with screenshots for this lab. 
+Open the [lab06-instructions-CreateAnAgentic.pdf](lab06-instructions-CreateAnAgentic.pdf) PDF document for step by step instructions with screenshots for this lab. 
 
 ---
 
