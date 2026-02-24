@@ -1,5 +1,10 @@
 ## Content for Creating your Copilot Agent ##
 
+### Getting Started ###
+
+Open the [SO-AI-Lab6-Agentic-AI.pdf](SO-AI-Lab6-Agentic-AI.pdf) PDF document for step by step instructions with screenshots for this lab. 
+
+---
 
 ### Step 1 - Creating a new Copilot Agent ###
 
@@ -31,6 +36,14 @@ documentation, such as FAQs, product documents
 - Do not make up any answers. If you cannot find an answer,
 let the user know you do not know
 - Provide references and links to source information
+
+---
+
+### Step 3 - Upload a Product FAQ for your Copilot Agent ###
+
+Upload an existing Product FAQ document for your product.  If you do not have a Product FAQ document available, an example product FAQ document is provided in the lab files:
+
+Example FAQ:  [Slack_Product_FAQ.pdf](Slack_Product_FAQ.pdf)
 
 
 ---
