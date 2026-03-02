@@ -94,7 +94,6 @@ lab/
 3. Make sure your workspace is open at the `lab/` folder level so the agent can reference relative paths.
 
 > **What is Agent mode?** In Agent mode, GitHub Copilot can read files across your workspace and create or edit files directly. You are giving it permission to act — not just answer. Always review what it produces before moving on.
-
 > **Format reference:** Before prompting, take a look at `reference (examples)/briefs/01-healthcare-portal.md` to see how a well-structured context document is organized. Your output doesn't need to match it exactly, but it sets a useful quality bar.
 
 ---
@@ -102,7 +101,6 @@ lab/
 ### Prompts
 
 Here are some example prompts you can use to generate your first set of artifacts — (a) an overview, (b) a summary of the challenges, and (c) identifying the technology opportunities:
-
 
 ### Prompt 2a — Create `overview.md`
 

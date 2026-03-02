@@ -8,7 +8,6 @@ Before working with the agent, review each raw material file and assess its valu
 - **maybe** — Partially useful; may have relevant details buried in noise. Could be summarized or mined selectively.
 - **noise** — Redundant, out of scope, or too raw to use meaningfully without significant processing.
 
-
 ---
 
 ## Assessment Table
