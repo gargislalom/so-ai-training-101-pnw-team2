@@ -30,7 +30,7 @@ By completing this lab, you will be able to:
 ### Step 1: Download VS Code
 
 1. Open a web browser.
-2. Go to: https://code.visualstudio.com/
+2. Go to: <https://code.visualstudio.com/>
 3. Download the macOS version of Visual Studio Code.
 
 ### Step 2: Install VS Code
@@ -81,8 +81,8 @@ Search for and install each of the following:
 git --version
 ```
 
-3. If a version number appears, Git is installed.
-4. If not, follow the prompts to install Git.
+1. If a version number appears, Git is installed.
+2. If not, follow the prompts to install Git.
 
 ### Step 8: Configure Git (First-Time Setup)
 
@@ -150,7 +150,7 @@ git log
 ### Step 16: Submit a License Request
 
 1. Github Copilot licenses are available to request through the standard service now ticket flow.
-2. Service Now URL: https://slalom.service-now.com/help?id=ec_dashboard_2024
+2. Service Now URL: <https://slalom.service-now.com/help?id=ec_dashboard_2024>
 3. Watch Outlook for a confirmation email.
 
 ---
@@ -177,8 +177,8 @@ git log
 // create a function that adds two numbers
 ```
 
-3. Observe Copilot suggestions appear in gray text.
-4. Press `Tab` to accept a suggestion.
+1. Observe Copilot suggestions appear in gray text.
+2. Press `Tab` to accept a suggestion.
 
 ---
 
