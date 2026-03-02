@@ -3,16 +3,18 @@
 Before working with the agent, review each raw material file and assess its value as context for a TPM planning a software initiative for Mary's Place.
 
 **Signal Rating definitions:**
+
 - **high-signal** — Directly useful for understanding what to build, why, or for whom. Should be processed into structured context.
 - **maybe** — Partially useful; may have relevant details buried in noise. Could be summarized or mined selectively.
 - **noise** — Redundant, out of scope, or too raw to use meaningfully without significant processing.
+
 
 ---
 
 ## Assessment Table
 
 | File | Signal Rating | Rationale | Action |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `raw-materials/01 Marys Place Organization.md` | | | |
 | `raw-materials/02 Marys Place Current Challenges.md` | | | |
 | `raw-materials/03 Intro Call with Marys Place.txt` | | | |
