@@ -28,3 +28,7 @@ After completing the table, consider the following before moving to Step 2:
 3. How would you describe the "primary user" of the software being discussed — and how confident are you in that description based on what you've read?
 
 > **Note:** There are no wrong answers here. The goal is to build the habit of *evaluating* your sources before asking an AI to synthesize them.
+
+---
+
+**Next:** Return to [README.md](../README.md) and continue with **Step 2: Context Ingestion**.

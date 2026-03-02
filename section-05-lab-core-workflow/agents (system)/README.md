@@ -8,7 +8,7 @@ This folder contains AI agent configuration files used in this lab.
 
 A configured AI agent that generates comprehensive Product Requirements Documents (PRDs) for Mary's Place software initiatives. It reads organizational context and product briefs, validates completeness, and outputs a structured PRD into the `documentation (output)/` folder.
 
-This agent is **not invoked directly** during this lab. Instead, you will reference it in **Step 3** to help identify what context information would be needed to run it successfully — which in turn surfaces gaps in your current context files.
+This agent is **not invoked directly** during the main lab steps. Instead, you will reference it in **Step 3** to help identify what context information would be needed to run it successfully — which in turn surfaces gaps in your current context files. It is also available as an **optional extension** in the *Going Further* section of the README.
 
 ### PRD Template (`prd-template.md`)
 
