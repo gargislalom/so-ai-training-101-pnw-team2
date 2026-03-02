@@ -29,7 +29,7 @@ Before starting, confirm you have the following:
 This lab follows the four-step workflow from the course:
 
 | Step | Activity | Mode | Time |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **1** | Review raw materials and assess signal value | Independent | ~15 min |
 | **2** | Use the agent to convert high-signal sources into structured context files | Agent mode | ~30 min |
 | **3** | Ask the agent what context is missing, then update accordingly | Ask mode | ~10 min |
@@ -39,7 +39,7 @@ This lab follows the four-step workflow from the course:
 
 ## Folder Structure
 
-```
+```text
 lab/
 ├── README.md                          ← You are here
 ├── signal-assessment.md               ← Step 1 worksheet
@@ -106,11 +106,12 @@ Here are some example prompts you can use to generate your first set of artifact
 
 ### Prompt 2a — Create `overview.md`
 
-```
+```text
 Using `raw-materials/01 Marys Place Organization.md` as your only source, create a new file at `context (ingestion)/org/overview.md`. The file should be a clean, structured markdown summary of Mary's Place covering their mission, vision, values, and organizational goals. Use concise bullet points rather than prose paragraphs. The audience is a product team building software for this organization.
 ```
 
 **After the agent runs:**
+
 - Open `context (ingestion)/org/overview.md` and review the output.
 - Check: Does it capture the key points accurately? Is anything missing or distorted?
 - Make any manual corrections before continuing.
@@ -119,11 +120,12 @@ Using `raw-materials/01 Marys Place Organization.md` as your only source, create
 
 ### Prompt 2b — Create `challenges.md`
 
-```
+```text
 Using `raw-materials/02 Marys Place Current Challenges.md` as your only source, create a new file at `context (ingestion)/org/challenges.md`. Distill and organize the operational challenges by service area, preserving the key details but removing any redundancy. Use concise bullet points. The audience is a product team scoping a software solution for Mary's Place.
 ```
 
 **After the agent runs:**
+
 - Open `context (ingestion)/org/challenges.md` and review the output.
 - Check: Are all four service areas represented? Are the most important pain points preserved?
 
@@ -131,11 +133,12 @@ Using `raw-materials/02 Marys Place Current Challenges.md` as your only source, 
 
 ### Prompt 2c — Create `tech-opportunities.md`
 
-```
+```text
 Using `raw-materials/03 Intro Call with Marys Place.txt` as your only source, create a new file at `context (ingestion)/org/tech-opportunities.md`. Read the full transcript and extract the specific technology opportunities, product concepts, and system-related priorities that stakeholders mentioned. Focus on: proposed product solutions, pain points that suggest technology needs, existing technology relationships and constraints (e.g., Microsoft, Amazon), and any product ideas raised by name. Organize the output into clearly labeled sections using concise bullet points. The audience is a TPM preparing to scope a software initiative.
 ```
 
 **After the agent runs:**
+
 - Open `context (ingestion)/org/tech-opportunities.md` and review the output.
 - Check: Does it capture the stakeholders' own language and framing, not just generic summaries? Are specific product concepts named?
 - The transcript is long — the agent may miss details. Note anything you recall from skimming it that seems absent.
@@ -153,7 +156,7 @@ Before moving on, compare your three new context files against your `signal-asse
 
 **Goal:** Use GitHub Copilot in Ask mode to identify what important context is still missing, then update your files accordingly.
 
-### Setup
+### Switch to Ask Mode
 
 1. In the Copilot Chat panel, switch the mode to **Ask** (conversational Q&A — the agent will not edit any files).
 2. Make sure all three context files from Step 2 are saved.
@@ -162,7 +165,7 @@ Before moving on, compare your three new context files against your `signal-asse
 
 Here's an example prompt:
 
-```
+```text
 Given the files in `context (ingestion)/org/`, what important information about the Mary's Place project seems to be missing that would be helpful for a TPM planning a software initiative for this organization?
 ```
 
@@ -188,7 +191,7 @@ Read through the agent's suggestions. For each gap it identifies:
 
 **Goal:** Save your work to a local Git commit using VS Code's Source Control panel — mirroring how real TPM teams track context and artifact changes over time.
 
-### Instructions
+### Steps
 
 1. Open the **Source Control** panel with `Ctrl+Shift+G` (or click the branching-icon in the Activity Bar).
 2. You will see a list of changed and new files under **Changes**. Review the list — you should see your three new context files, your updated `signal-assessment.md`, and any edits from Step 3.
@@ -215,7 +218,7 @@ If you want to practice clean commit hygiene, you can stage and commit in two se
 You've now completed the core context ingestion workflow. Here's what you practiced:
 
 | Skill | Where |
-|---|---|
+| --- | --- |
 | Evaluating source quality before prompting | Step 1 |
 | Writing specific, scoped Agent-mode prompts | Step 2 |
 | Reviewing and correcting AI-generated output | Step 2 (post-prompt review) |
