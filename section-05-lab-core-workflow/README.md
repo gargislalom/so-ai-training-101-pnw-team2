@@ -231,3 +231,7 @@ If you finish early or want to extend the exercise:
 - Ask the agent in Ask mode: *"Based on `context (ingestion)/org/challenges.md`, what are the top 3 riskiest assumptions a TPM might make when scoping an intake system for Mary's Place?"*
 - Open `agents (system)/prd-generator.agent.md` and review what inputs it expects. How well does your current `context (ingestion)/org/` folder satisfy those requirements?
 - Try running the PRD generator agent and see what it produces — or where it gets stuck due to missing context.
+
+---
+
+**Next:** [Section 06 — Creating a Copilot Agent](../section-06-lab-create-agent/README.md)

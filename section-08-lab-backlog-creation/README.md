@@ -1,8 +1,8 @@
 ﻿# Lab Exercise: Creating a Backlog with AI
 
-**Objective:** Use AI to transform a completed PRD into a structured engineering backlog  starting with reusable templates, then generating epics and user stories grounded in the source document.
+**Objective:** Use AI to transform a completed PRD into a structured engineering backlog — starting with reusable templates, then generating epics and user stories grounded in the source document.
 
-**Estimated time:** 1.52 hours
+**Estimated time:** 1.5–2 hours
 
 **Prerequisites:**
 
@@ -49,14 +49,14 @@ section-08-lab-backlog-creation/
 
 Before prompting, spend 5 minutes reading:
 
-1. The **Executive Summary** and **Section 1.6 Success Criteria** in the PRD  these define what the backlog needs to accomplish.
-2. One completed epic (`documentation (output)/epics/epic-information-retrieval-rag.md`)  notice the YAML frontmatter, the OKRs, and the acceptance criteria format.
-3. One completed story (`documentation (output)/stories/story-search-by-product-name.md`)  notice how it links back to its parent epic and uses the `As a <persona>, I can <action> so that <benefit>` format.
+1. The **Executive Summary** and **Section 1.6 Success Criteria** in the PRD — these define what the backlog needs to accomplish.
+2. One completed epic (`documentation (output)/epics/epic-information-retrieval-rag.md`) — notice the YAML frontmatter, the OKRs, and the acceptance criteria format.
+3. One completed story (`documentation (output)/stories/story-search-by-product-name.md`) — notice how it links back to its parent epic and uses the `As a <persona>, I can <action> so that <benefit>` format.
 
 **After you do this:**
 
-- You should be able to name 23 capability areas from the PRD (e.g., information retrieval, safety and compliance, escalation).
-- Note which personas appear most often  they will anchor your stories.
+- You should be able to name 2–3 capability areas from the PRD (e.g., information retrieval, safety and compliance, escalation).
+- Note which personas appear most often — they will anchor your stories.
 
 ---
 
@@ -231,6 +231,10 @@ Before moving on, consider:
 - Which capability area generated the most detailed acceptance criteria? Why?
 - Did the AI ever introduce a metric you couldn't trace back to the PRD? How did you handle it?
 - What would you do differently in the prompts if you were generating a backlog for a different domain or compliance regime?
+
+---
+
+**Next:** [Section 09 — Creating a Skill](../section-09-lab-create-skill/README.md)
 
 ---
 

@@ -59,3 +59,7 @@ Upload an existing Product FAQ document for your product. If you do not have one
 **3**
 **Title**: Product Support
 **Message**: How do I get technical support for this product?
+
+---
+
+**Next:** [Section 07 — Creating PRDs with AI](../section-07-lab-prd-creation/README.md)

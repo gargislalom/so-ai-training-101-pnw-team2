@@ -200,3 +200,7 @@ git log
 ---
 
 ✅ **Lab Complete**
+
+---
+
+**Next:** [Section 05 — Context Ingestion & AI-Assisted Synthesis](../section-05-lab-core-workflow/README.md)

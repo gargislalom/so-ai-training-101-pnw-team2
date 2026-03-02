@@ -505,4 +505,4 @@ These are real tools you can use starting tomorrow. Copy the skill folders into 
 
 ---
 
-**Next:** Section 10 — Slalom SO AI Enablement Training
+**Next:** Section 10 — Slalom SO AI Enablement Training *(coming soon)*
