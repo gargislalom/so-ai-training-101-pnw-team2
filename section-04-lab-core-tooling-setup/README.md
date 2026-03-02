@@ -1,4 +1,4 @@
-# Lab 1: Setting Up VS Code, Git, and GitHub Copilot
+# Lab Exercise: Setting Up VS Code, Git, and GitHub Copilot
 
 ## Overview
 
