@@ -1,80 +1,237 @@
-## Lab Exercise: Prompting Guide for Epic and Story Assets
+﻿# Lab Exercise: Creating a Backlog with AI
 
-### Purpose
-- Provide a repeatable approach for generating epic and story templates (plus completed artifacts) from any product requirements source.
-- Keep prompts modular so teams can swap in new domains, compliance regimes, or technology stacks without rewriting the whole instruction set.
+**Objective:** Use AI to transform a completed PRD into a structured engineering backlog  starting with reusable templates, then generating epics and user stories grounded in the source document.
 
-### Core Inputs
-- Primary source: the current specification (PRD/BRD/vision brief). Reference it explicitly in prompts using its workspace path, e.g., `<SOURCE_DOC_PATH>`.
-- Supporting artifacts: existing epics and stories (if any) for tone, formatting, and terminology alignment.
+**Estimated time:** 1.52 hours
 
----
+**Prerequisites:**
 
-## Building an Epic Template Prompt
-1. **Clarify scope**: name the program/initiative, highlight domain or compliance needs (e.g., HIPAA, PCI-DSS, ISO 27001), and mention the core tech stack or platforms.
-2. **Enumerate sections**: role/context, problem statement, success metrics, functional vs. non-functional scope, risks, dependencies, and acceptance checkpoints.
-3. **Call out formatting**: request markdown headings, numbered lists, and tables for requirements to enforce consistency.
-4. **Guardrails**: instruct the model to cite or reference the source document and avoid prohibited statements (e.g., no clinical advice, no roadmap commitments).
-5. **Add a summary block**: require a 2-3 sentence human-readable synopsis so stakeholders can skim the epic quickly.
-
-**Sample prompt**
-```
-You are drafting an epic template for the initiative described in "<SOURCE_DOC_PATH>".
-Create a reusable markdown template with these sections: Executive Summary (2-3 sentence plain-language recap), Overview, User Value, Scope (in/out), Functional Requirements table, Non-Functional Requirements table, Dependencies, Risks, Metrics, Open Questions, and Audit/Compliance Notes. Leave clear placeholder text (<fill me>) wherever project-specific entries belong and remind the author to cite source material.
-```
+- Completed Section 07 (or have a PRD ready to work from)
+- GitHub Copilot or another AI assistant open and ready
+- Familiarity with agile epics and user stories
 
 ---
 
-## Building a Story Template Prompt
-1. **Tie back to epics**: include placeholders for epic link, feature area, and any regulatory or policy references.
-2. **Structure**: title, story summary (2 sentences), persona, problem, desired outcome, acceptance criteria (Gherkin/table), non-functional checks, telemetry plan, and rollout/rollback notes.
-3. **Traceability**: add slots for document citations, data sources, and audit logging expectations.
-4. **Synopsis requirement**: ensure every story starts with a concise, human-readable summary capturing who needs what and why.
+## What You Will Build
 
-**Sample prompt**
-```
-Generate a markdown user story template aligned to the program defined in "<SOURCE_DOC_PATH>". Include sections for: Title, Epic Link, Persona, Story Summary (2 sentences), Problem, Desired Outcome, Acceptance Criteria (Gherkin table), Non-Functional/Compliance Notes, Telemetry & Reporting, Dependencies, Risks & Mitigations, Rollout/Validation Checklist, and Source References. Add reminders to cite the originating document or repository when instantiating the story.
-```
+By the end of this lab, you will have practiced generating:
 
----
-
-## Authoring Epics from the Source Document
-1. **Select a theme**: map epics to major sections or capability areas in the source document (e.g., Retrieval, Safety, Integrations, Experience).
-2. **Extract problems and goals**: reuse the metrics and business outcomes already defined (throughput targets, SLAs, compliance thresholds).
-3. **List functional scope**: capture the relevant requirement bullets from the spec and separate what is explicitly out of scope.
-4. **Highlight integrations or dependencies**: note key systems, APIs, data sources, or partner teams.
-5. **Capture risks**: mirror the spec’s risk tables or assumptions to preserve traceability.
-
-**Sample prompt**
-```
-Using "<SOURCE_DOC_PATH>", draft the <EPIC_NAME> epic. Summarize the problem and target outcomes using the metrics provided in the document. Detail functional scope (cite the numbered requirements) and non-functional expectations (latency, uptime, compliance). Include sections for Overview, Users, Scope, Requirements, Success Metrics, Risks/Mitigations, Dependencies, and Open Questions. Close with references back to the source document.
-```
+| Artifact | Description |
+| --- | --- |
+| Epic template | A reusable structure for any epic in this program |
+| User story template | A reusable structure for any story in this program |
+| Completed epics | Capability-level epics grounded in the PRD |
+| Completed stories | Atomic, testable user stories linked to epics |
 
 ---
 
-## Authoring Stories from the Source Document
-1. **Choose persona + scenario**: pull directly from persona descriptions or user journeys in the spec.
-2. **Ground functionality**: tie the story to specific requirements, systems, or datasets mentioned.
-3. **Include compliance/safety**: reiterate any refusal behavior, audit logging, or privacy constraints relevant to the story.
-4. **Define measurable acceptance criteria**: borrow concrete targets (response time, accuracy, retention period) from the spec so testing stays objective.
+## Folder Structure
 
-**Sample prompt**
+```text
+section-08-lab-backlog-creation/
+ README.md                          <- This file (lab instructions)
+ context (ingestion)/
+    medical-device-support-agent-prd.md  <- Your source document
+ documentation (output)/
+     epics/
+        epic-template.md           <- Reference template
+        epic-*.md                  <- Example completed epics
+     stories/
+         story-template.md          <- Reference template
+         story-*.md                 <- Example completed stories
 ```
-Create a detailed user story for "<STORY_FOCUS>" based on "<SOURCE_DOC_PATH>". Identify the persona, describe the trigger scenario, and outline the desired outcome. Provide acceptance criteria covering functionality, quality/performance, and compliance requirements cited in the document. Include sections for Summary, Problem, Desired Outcome, Acceptance Criteria (Gherkin), Non-Functional/Compliance Notes, Telemetry, Dependencies, Risks, and Rollout checklist with source citations.
+
+**Source document:** All prompts in this lab reference `context (ingestion)/medical-device-support-agent-prd.md`. Open it before you start so you know what's in it.
+
+---
+
+## Phase 1: Orient Yourself
+
+Before prompting, spend 5 minutes reading:
+
+1. The **Executive Summary** and **Section 1.6 Success Criteria** in the PRD  these define what the backlog needs to accomplish.
+2. One completed epic (`documentation (output)/epics/epic-information-retrieval-rag.md`)  notice the YAML frontmatter, the OKRs, and the acceptance criteria format.
+3. One completed story (`documentation (output)/stories/story-search-by-product-name.md`)  notice how it links back to its parent epic and uses the `As a <persona>, I can <action> so that <benefit>` format.
+
+**After you do this:**
+
+- You should be able to name 23 capability areas from the PRD (e.g., information retrieval, safety and compliance, escalation).
+- Note which personas appear most often  they will anchor your stories.
+
+---
+
+## Phase 2: Generate an Epic Template
+
+Start by prompting AI to build a reusable epic template for this program. Grounding the template in the actual PRD ensures it reflects the right compliance and domain requirements.
+
+```text
+You are drafting an epic template for the initiative described in
+"context (ingestion)/medical-device-support-agent-prd.md".
+
+Create a reusable markdown template with these sections:
+- YAML frontmatter (title, summary, owner, priority, phase, personas,
+  OKRs, business_value, success_metrics, regulatory_requirements,
+  security_considerations, dependencies, estimated_effort,
+  monitoring_metrics, acceptance_criteria, out_of_scope,
+  stakeholders, links)
+- Human-readable Summary (2-3 sentences)
+- OKRs (objective + 3-5 measurable key results)
+- Objective and Business Value
+- Personas Impacted
+- Acceptance Criteria
+- Validation / QA Plan
+- Monitoring and Metrics
+- Out of Scope
+- Dependencies
+- Stakeholders / Reviewers
+- Notes and Links
+
+Use clear placeholder text (<fill me>) where project-specific entries
+belong. Remind the author to cite the source PRD for all metrics and
+requirements used.
 ```
+
+**After you run this:**
+
+- Compare the AI output to `documentation (output)/epics/epic-template.md`  are the sections consistent?
+- Adjust any placeholder language that is vague or doesn't reflect the healthcare/regulated context of this program.
+- Note whether the template prompts the author to tie KRs back to the PRD's success metrics (Section 1.6). If not, add that reminder.
+
+---
+
+## Phase 3: Author Epics from the PRD
+
+Pick one or two capability areas from the PRD and generate completed epics. Use the template structure you reviewed in Phase 2.
+
+### Choose a Capability Area
+
+The PRD covers several major capability areas. Pick one to start:
+
+- Natural language information retrieval (RAG over SharePoint)
+- Safety, compliance, and audit logging
+- Escalation and Dynamics 365 integration
+- Analytics and knowledge gap reporting
+- Context management and conversation state
+
+### Generate the Epic
+
+```text
+Using "context (ingestion)/medical-device-support-agent-prd.md",
+draft the [REPLACE WITH YOUR CHOSEN CAPABILITY] epic.
+
+Summarize the problem and target outcomes using the metrics in
+Section 1.6 of the document. Detail:
+- Functional scope (cite the numbered requirements, e.g., FR-1, NFR-3)
+- Non-functional expectations (latency, uptime, compliance thresholds)
+- HIPAA and regulatory constraints relevant to this capability
+
+Include these sections: Human-readable Summary, OKRs, Objective and
+Business Value, Personas Impacted, Acceptance Criteria, Validation /
+QA Plan, Monitoring and Metrics, Out of Scope, Dependencies,
+Stakeholders / Reviewers, and Notes.
+
+Close with a reference back to the PRD.
+```
+
+**After you run this:**
+
+- Verify the acceptance criteria are testable  each one should be verifiable by a QA engineer without asking follow-up questions.
+- Check that any metric used in the OKRs (e.g., "p90 response time <5s") traces back to a number in the PRD. If AI invented a number, replace it.
+- Review the Out of Scope section carefully  for a healthcare AI system, being explicit about what the agent will *not* do (e.g., no clinical advice, no PHI storage) is as important as what it will do.
+- Compare your output to `documentation (output)/epics/epic-information-retrieval-rag.md` as a reference.
+
+---
+
+## Phase 4: Generate a Story Template
+
+Now build a reusable story template tied to this program's personas and compliance requirements.
+
+```text
+Generate a markdown user story template for the program defined in
+"context (ingestion)/medical-device-support-agent-prd.md".
+
+Include sections for:
+- YAML frontmatter (title, parent_epic, summary, owner, priority,
+  sprint, story_points, personas, dependencies, acceptance_criteria,
+  tasks, links)
+- User story in the format: As a <persona>, I can <action> so that <benefit>
+- Acceptance Criteria (Gherkin-style table)
+- Non-Functional / Compliance Notes
+- Telemetry and Reporting
+- Dependencies
+- Risks and Mitigations
+- Rollout / Validation Checklist
+- Source References
+
+Add a reminder to link every story to its parent epic and to cite
+the originating PRD section when establishing acceptance criteria.
+```
+
+**After you run this:**
+
+- Compare to `documentation (output)/stories/story-template.md`  is the format consistent?
+- Make sure the template includes a slot for `parent_epic`  traceability from story  epic  PRD is essential for regulated environments.
+- Add any compliance-specific reminders missing from the AI output (e.g., "note any audit logging or PHI handling requirements relevant to this story").
+
+---
+
+## Phase 5: Author Stories from an Epic
+
+Using the epic you generated in Phase 3, write 35 user stories that implement it.
+
+### Identify the Personas and Scenarios
+
+Look at the personas in your epic. For each high-priority acceptance criterion, there is usually one or more stories.
+
+### Generate the Stories
+
+```text
+Based on the epic: [PASTE YOUR EPIC SUMMARY OR PATH]
+
+And the PRD at "context (ingestion)/medical-device-support-agent-prd.md",
+generate 3-5 user stories that implement this epic.
+
+For each story:
+- Identify the persona from the PRD's Section 1.2
+- Describe the trigger scenario (what the user is trying to do)
+- Write the story: As a <persona>, I can <action> so that <benefit>
+- Provide acceptance criteria covering functionality, performance,
+  and compliance requirements cited in the document
+- Include: Summary, Acceptance Criteria (Gherkin), Non-Functional /
+  Compliance Notes, Telemetry, Dependencies, Risks, and Rollout
+  checklist with source citations
+
+Keep each story small enough to complete in a single sprint.
+```
+
+**After you run this:**
+
+- Check that each story is independently deliverable  a story that requires three other stories to be done first is an epic, not a story. Break it down further.
+- Verify the persona for each story is real  it should match one of the five personas defined in PRD Section 1.2.
+- For any story touching PHI, escalation, or audit logging, verify the compliance notes section is explicit about what must be logged and retained.
+- Compare your output to the examples in `documentation (output)/stories/`  look at format and level of detail.
 
 ---
 
 ## Prompting Tips
-- Reference full workspace paths (replace `<SOURCE_DOC_PATH>` with the actual file) so the model grounds answers in the right material.
-- Ask for numbered steps, tables, and callouts to keep artifacts uniform across authors.
-- Remind the model to maintain citations or placeholders pointing back to the originating documents or knowledge bases.
-- When chaining prompts (template → epic → story), feed the previous output back into the next request to preserve structure and terminology.
+
+Keep these principles in mind as you chain prompts throughout the lab:
+
+- **Reference the PRD by path** in every prompt  this grounds the AI in the right material and prevents invented metrics.
+- **Feed outputs forward**  when authoring stories, paste or reference the epic you just generated so the AI preserves terminology and acceptance criteria.
+- **Be specific about compliance**  for healthcare projects, explicitly call out HIPAA, FDA IFU alignment, and audit logging in each prompt or the AI will treat them as optional.
+- **Ask for numbered requirements tables** to keep artifacts consistent across multiple authors.
 
 ---
 
-## Safe Regeneration When Context Changes
-- **Version control inputs**: note which source version (commit hash/date) informed the prompt so regenerated artifacts can be diffed easily.
-- **Call out deltas**: specify exactly what changed (e.g., “Payment API now includes tokenized cards”) so the model updates only relevant sections.
-- **Protect manual edits**: instruct the model to refresh targeted sections (“update Success Metrics with latest KPIs; leave Risks as-is”) to avoid overwriting curated content.
-- **Revalidate summaries**: whenever underlying context changes, regenerate the human-readable summary first so reviewers can quickly spot mismatches before deeper edits.
+## Reflection
+
+Before moving on, consider:
+
+- Which capability area generated the most detailed acceptance criteria? Why?
+- Did the AI ever introduce a metric you couldn't trace back to the PRD? How did you handle it?
+- What would you do differently in the prompts if you were generating a backlog for a different domain or compliance regime?
+
+---
+
+**Next:** [Section 09  Creating a Skill](../section-09-lab-create-skill/README.md)
