@@ -77,12 +77,12 @@ Search for and install each of the following:
 1. Open **Terminal** (Applications → Utilities → Terminal).
 2. Run:
 
-```bash
-git --version
-```
+   ```bash
+   git --version
+   ```
 
-1. If a version number appears, Git is installed.
-2. If not, follow the prompts to install Git.
+3. If a version number appears, Git is installed.
+4. If not, follow the prompts to install Git.
 
 ### Step 8: Configure Git (First-Time Setup)
 
@@ -173,12 +173,12 @@ git log
 1. Open or create a file (for example, `test.js`).
 2. Start typing a comment such as:
 
-```javascript
-// create a function that adds two numbers
-```
+   ```javascript
+   // create a function that adds two numbers
+   ```
 
-1. Observe Copilot suggestions appear in gray text.
-2. Press `Tab` to accept a suggestion.
+3. Observe Copilot suggestions appear in gray text.
+4. Press `Tab` to accept a suggestion.
 
 ---
 
