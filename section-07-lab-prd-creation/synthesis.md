@@ -1,33 +1,22 @@
-# The Synthesis Phase
+﻿# Phase 2: Synthesis
 
+**Goal:** Transform raw discovery materials into structured PRD content — organized requirements, user personas, use cases, success metrics, and draft section text.
 
-## From Discovery to Documentation
-
-After discovery, you're sitting on a pile of notes, transcripts, and insights. The synthesis phase transforms this raw material into structured PRD content. This is where AI truly shines - turning messy inputs into clear, organized requirements.
-
-## The Challenge
-
-Discovery typically produces:
-- Meeting notes from 5-10 stakeholder conversations
-- Scattered requirements across different formats
-- Conflicting priorities and opinions
-- Implied needs that weren't explicitly stated
-- Technical jargon mixed with business language
-
-**Your goal**: Create a single, coherent document that all stakeholders can understand and approve.
+---
 
 ## Step 1: Upload and Organize Discovery Materials
 
 ### Gather Your Sources
 
 Before starting synthesis, collect:
+
 - Meeting notes and transcripts from all stakeholder conversations
 - Existing documentation (current state processes, technical specs)
 - Competitive research or market insights
 - Internal reference materials (like Azure Foundry patterns)
 - Any artifacts or examples shared by stakeholders
 
-```{.markdown}
+```text
 **Example Prompt: Initial Organization**
 
 I'm creating a PRD for a customer service chatbot for a healthcare 
@@ -56,11 +45,11 @@ sections:
 For each section, indicate which source materials are most relevant.
 ```
 
-**Expected Output:**
-- Content mapping (which sources inform which sections)
-- Initial outline with placeholders
-- Identification of overlapping information
-- Gaps that need additional research
+**After you run this:**
+
+- Review the content mapping — does each source map to the right section?
+- Note any sections that have no source material yet; those are your open gaps.
+- Keep this outline open as your working structure throughout the rest of Phase 2.
 
 ## Step 2: Extract and Structure Requirements
 
@@ -68,7 +57,7 @@ For each section, indicate which source materials are most relevant.
 
 Requirements are scattered across conversations, sometimes contradictory, often vague. AI helps you extract and organize them systematically.
 
-```{.markdown}
+```text
 **Example Prompt: Requirement Extraction**
 
 Review these stakeholder interview notes:
@@ -85,16 +74,15 @@ Extract all requirements mentioned. For each requirement:
 Format as a structured table.
 ```
 
-**Expected Output:**
+**After you run this:**
 
-| Requirement | Category | Priority | Source | Dependencies | Notes |
-|------------|----------|----------|--------|--------------|-------|
-| Respond to customer queries within 2 seconds | Non-Functional | Must-Have | CS Director | Azure capacity | Need to define "query" scope |
-| Search SharePoint documents | Functional | Must-Have | IT Team | SharePoint access | Document permissions? |
+- Correct any requirements that were misunderstood or over-simplified.
+- Add requirements you recall from the conversations that didn't appear in the output.
+- Flag anything marked "needs clarification" for a stakeholder follow-up.
 
 ### Identify Conflicts and Ambiguities
 
-```{.markdown}
+```text
 **Example Prompt: Conflict Analysis**
 
 Compare these extracted requirements:
@@ -116,11 +104,11 @@ For each issue, suggest:
 - Potential impact if not addressed
 ```
 
-**Expected Output:**
-- Conflict matrix
-- Ambiguity flags with clarifying questions
-- Implied requirements to validate
-- Priority order for resolution
+**After you run this:**
+
+- Prioritize the conflicts by impact on scope or architecture.
+- For each implied requirement surfaced, decide: add it, or flag it as an open question for stakeholders.
+- Resolve critical conflicts before drafting sections that depend on them.
 
 ## Step 3: Develop Key PRD Sections
 
@@ -128,7 +116,7 @@ For each issue, suggest:
 
 Transform stakeholder descriptions into actionable personas.
 
-```{.markdown}
+```text
 **Example Prompt: Create User Personas**
 
 Based on these stakeholder interviews describing customer service 
@@ -150,14 +138,14 @@ For each persona include:
 Make personas realistic and specific, not generic.
 ```
 
-**Expected Output:**
-- 2-3 detailed personas (e.g., "Sarah - Experienced Support Agent", "Mike - New Hire", "Lisa - Escalation Specialist")
-- Each with specific pain points tied to business objectives
-- Clear success criteria per persona
+**After you run this:**
+
+- Review the personas against your actual stakeholder notes — adjust any details that feel generic rather than specific to this project.
+- If a key user type is missing, prompt a follow-up persona.
 
 ### Use Cases and User Stories
 
-```{.markdown}
+```text
 **Example Prompt: Generate Use Cases**
 
 Based on these functional requirements and user personas:
@@ -183,15 +171,14 @@ Prioritize use cases that address the most common or highest-value
 scenarios mentioned in discovery.
 ```
 
-**Expected Output:**
-- Prioritized use case list
-- Detailed flows for each
-- Clear success criteria
-- Coverage map (which requirements each use case addresses)
+**After you run this:**
+
+- Check that the top use cases reflect the highest-value scenarios from your stakeholder conversations, not just the easiest ones to describe.
+- For each use case, verify the happy path is realistic given your technical constraints.
 
 ### Success Metrics
 
-```{.markdown}
+```text
 **Example Prompt: Define Success Metrics**
 
 Based on these business objectives:
@@ -226,11 +213,10 @@ For each metric:
 - Note who owns the metric
 ```
 
-**Expected Output:**
-- Comprehensive metrics framework
-- Clear targets and baselines
-- Measurement plan
-- Ownership assignments
+**After you run this:**
+
+- Validate each metric with at least one stakeholder before committing to it in the PRD. Metrics create accountability — make sure stakeholders have actually agreed to them.
+- Remove or defer any metric that has no clear owner or measurement method.
 
 ## Step 4: Fill Knowledge Gaps
 
@@ -238,7 +224,7 @@ For each metric:
 
 As you draft sections, you'll identify areas where you need additional context or validation.
 
-```{.markdown}
+```text
 **Example Prompt: Research Knowledge Gaps**
 
 I'm working on the technical architecture section for a healthcare 
@@ -258,17 +244,16 @@ For each topic, provide:
 - Sources or references for validation
 ```
 
-**Expected Output:**
-- Research findings for each gap
-- Benchmarks and standards
-- Considerations specific to your domain
-- References for stakeholder validation
+**After you run this:**
+
+- Spot-check the benchmarks against a second source — AI research is a starting point, not a final reference.
+- Treat any benchmark that will be cited in the PRD to stakeholders as requiring validation.
 
 ## Step 5: Create Comprehensive Section Drafts
 
 ### Technical Architecture
 
-```{.markdown}
+```text
 **Example Prompt: Draft Technical Architecture**
 
 Create a technical architecture section for a PRD based on:
@@ -300,15 +285,14 @@ Include:
 Write for both technical and business audiences.
 ```
 
-**Expected Output:**
-- Complete technical architecture section
-- Clear component descriptions
-- Data flow documentation
-- Scalability and security considerations
+**After you run this:**
+
+- Review the technical architecture draft with someone technical before it goes into a PRD — this section requires more validation than most.
+- Flag any assumptions embedded in the architecture (e.g., Azure capacity, SharePoint access) that need confirmation.
 
 ### Implementation Approach
 
-```{.markdown}
+```text
 **Example Prompt: Implementation Approach**
 
 Based on this project scope:
@@ -345,11 +329,10 @@ Recommend an implementation approach covering:
 Provide specific, actionable recommendations.
 ```
 
-**Expected Output:**
-- Phased implementation plan
-- Development methodology
-- Key decision points
-- Risk mitigation built into the approach
+**After you run this:**
+
+- Review the phasing strategy against your actual timeline and team constraints — adjust if it assumes more capacity than you have.
+- Validate the MVP scope with your key stakeholders before moving to Phase 3.
 
 ## The Iterative Flow
 
@@ -367,7 +350,7 @@ AI makes each cycle faster, but critical thinking and validation are still essen
 
 ### Ensure Traceability
 
-```{.markdown}
+```text
 **Example Prompt: Verify Traceability**
 
 Review these PRD sections for traceability:
@@ -390,36 +373,21 @@ Create a traceability matrix showing:
 Identify gaps or disconnects.
 ```
 
-**Expected Output:**
-- Traceability matrix
-- Gap analysis
-- Recommendations for alignment
+**After you run this:**
 
-## Common Pitfalls to Avoid
+- For any orphaned requirements (no clear business value), decide: cut them or find the objective they support.
+- For any broken chains, either add the missing requirement or escalate the unresolved objective to stakeholders.
 
-1. **Taking AI output as final**: Always review and validate
-2. **Forgetting stakeholder voice**: Ensure requirements reflect actual needs, not AI interpretation
-3. **Losing the narrative**: PRD should tell a coherent story, not just list requirements
-4. **Over-relying on templates**: Adapt to your specific project context
+## Reflection
 
-## Workflow Summary
+Before moving on, review your drafted PRD outline:
 
-**Traditional Approach:**
-- Days to manually organize notes
-- Easy to miss connections or conflicts
-- Inconsistent structure across sections
-- Multiple drafts to get it right
+- Which sections feel most uncertain or thinly sourced?
+- Are there requirements that still feel vague or untestable?
+- Do your success metrics reflect what stakeholders actually said they care about?
 
-**With AI:**
-- Hours to extract and structure requirements
-- Systematic conflict detection
-- Consistent, comprehensive structure
-- First draft is much closer to final
+---
 
-**Result**: A solid PRD foundation in days instead of weeks.
+**Next:** [Phase 3 — Market & Competitive Analysis](market-analysis.md)
 
-## Next Steps
 
-With your PRD structured and initial content drafted, move to:
-- [Market & Competitive Analysis](market-analysis.md) to validate and enrich your approach
-- [Risk Analysis](risk-analysis.md) to identify and mitigate potential issues

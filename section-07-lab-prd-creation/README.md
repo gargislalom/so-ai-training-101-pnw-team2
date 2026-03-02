@@ -1,110 +1,91 @@
+﻿# Lab Exercise: Creating PRDs with AI
 
-# Lab Exercise: Creating PRDs with AI (A Guide for Solution Owners)
+## Objective
 
+Practice the end-to-end workflow for using AI to produce a comprehensive Product Requirements Document. By the end of this lab, you will have:
 
-## Overview
+- Used AI to accelerate stakeholder discovery and domain research
+- Synthesized raw discovery materials into structured PRD content
+- Validated requirements against market standards and competitive benchmarks
+- Identified and mitigated risks across technical, organizational, and compliance dimensions
+- Refined your PRD through AI-assisted quality checks
 
-This guide demonstrates how Solution Owners can leverage AI to create comprehensive Product Requirement Documents (PRDs) faster and with higher quality. By using AI strategically throughout the PRD creation process, you can:
+**Estimated time:** 2–3 hours (full pass); individual phases can be completed in 30–45 minutes each
 
-- **Compress timelines**: Complete PRDs in 2 weeks instead of 4-6 weeks
-- **Improve quality**: Systematic quality checks catch gaps and inconsistencies
-- **Increase confidence**: Market research and risk analysis inform better decisions
-- **Scale expertise**: Access domain knowledge even in unfamiliar areas
+---
 
-## The AI-Accelerated PRD Workflow
+## Prerequisites
 
-This guide walks through five key phases:
+Before starting, confirm you have the following:
 
-### 1. [Discovery Acceleration](discovery.md)
-Learn how to prepare for and conduct stakeholder interviews more effectively, synthesize findings in real-time, and identify gaps early.
+- [ ] **GitHub Copilot Chat** (or another AI assistant) accessible
+- [ ] A project or scenario to work from — the examples in this lab use a healthcare customer service chatbot, but the prompts adapt to any domain
+- [ ] A working folder for your PRD output
 
-**Key capabilities:**
+---
 
-- Domain research and context building
-- Stakeholder-specific interview guides
-- Real-time synthesis of findings
-- Gap identification
+## Lab Overview
 
-### 2. [The Synthesis Phase](synthesis.md)
-Transform raw discovery materials into structured requirements, organize information effectively, and create the foundation of your PRD.
+This lab walks through five sequential phases. Each phase builds on the last — but they can also be used independently as reference prompts when you need them.
 
-**Key capabilities:**
+| Phase | File | Activity | Time |
+| --- | --- | --- | --- |
+| **1** | [discovery.md](discovery.md) | Prepare for stakeholder interviews, build domain knowledge, synthesize findings | ~45 min |
+| **2** | [synthesis.md](synthesis.md) | Transform discovery materials into structured PRD sections | ~45 min |
+| **3** | [market-analysis.md](market-analysis.md) | Research the competitive landscape, validate requirements against market standards | ~30 min |
+| **4** | [risk-analysis.md](risk-analysis.md) | Identify risks, develop mitigation strategies, strengthen requirements | ~30 min |
+| **5** | [refinement.md](refinement.md) | Run quality checks and prepare your PRD for stakeholder approval | ~30 min |
 
-- Extracting and structuring requirements
-- Identifying conflicts and ambiguities
-- Developing user personas and use cases
-- Defining success metrics
+---
 
-### 3. [Market & Competitive Analysis](market-analysis.md)
-Understand the competitive landscape, validate requirements against market standards, and position your solution effectively.
+## Folder Structure
 
-**Key capabilities:**
+```text
+section-07-lab-prd-creation/
+├── README.md               ← You are here
+├── discovery.md            ← Phase 1
+├── synthesis.md            ← Phase 2
+├── market-analysis.md      ← Phase 3
+├── risk-analysis.md        ← Phase 4
+└── refinement.md           ← Phase 5
+```
 
-- Competitive landscape research
-- Feature benchmarking
-- Industry trends and best practices
-- ROI and cost benchmarks
+---
 
-### 4. [Risk Analysis](risk-analysis.md)
-Identify comprehensive risks, develop mitigation strategies, and build stakeholder confidence through proactive planning.
+## Why This Workflow Matters
 
-**Key capabilities:**
+### Traditional PRD Timeline: 4–6 Weeks
 
-- Comprehensive risk identification
-- Domain-specific risk analysis
-- Learning from failures
-- Mitigation strategy development
-
-### 5. [Refinement & Quality Checks](refinement.md)
-Ensure your PRD is complete, consistent, clear, and ready for stakeholder approval.
-
-**Key capabilities:**
-
-- Completeness assessment
-- Internal consistency checks
-- Requirements clarity and testability
-- Stakeholder perspective review
-
-## Timeline Comparison
-
-**Traditional Approach: 4-6 weeks**
-
-- Week 1-2: Discovery and research
-- Week 3-4: Document drafting
+- Weeks 1–2: Discovery and research
+- Weeks 3–4: Document drafting
 - Week 5: Review and rework
 - Week 6: Final approval
 
-**AI-Accelerated Approach: 2 weeks**
+### AI-Accelerated Timeline: ~2 Weeks
 
-- Days 1-5: Discovery (with AI preparation)
-- Days 3-6: Market analysis (parallel)
-- Days 6-8: Synthesis and structuring
-- Days 7-9: Risk analysis (parallel)
-- Days 9-10: Refinement and quality checks
+- Days 1–5: Discovery (with AI preparation and real-time synthesis)
+- Days 3–6: Market analysis (can run in parallel)
+- Days 6–8: Synthesis and structuring
+- Days 7–9: Risk analysis (can run in parallel)
+- Days 9–10: Refinement and quality checks
 - Day 11+: Stakeholder review and approval
 
-## Getting Started
+The time savings come not from cutting corners — they come from AI handling research, synthesis, and gap detection so you can focus on stakeholder engagement and strategic decisions.
 
-Navigate through each section using the menu above to learn specific techniques, see example prompts, and understand how to apply these approaches to your projects.
-
-Each section includes:
-
-- **Why it matters**: Context for the phase
-- **Use cases**: Specific applications of AI
-- **Prompt templates**: Copy-paste examples you can adapt
-- **Expected outputs**: What to include in your PRD
-- **Workflows**: Step-by-step processes
+---
 
 ## Key Principles
 
-Throughout this guide, remember:
+Keep these in mind throughout the lab:
 
-1. **AI is a collaborator, not a replacement**: You bring domain expertise, stakeholder relationships, and strategic thinking. AI accelerates research, synthesis, and quality checks.
+1. **AI is a collaborator, not a replacement.** You bring domain expertise, stakeholder relationships, and judgment. AI accelerates research, synthesis, and quality checks — it does not replace your thinking.
 
-2. **Iterate, don't generate once**: Use AI across multiple cycles of refinement rather than expecting perfect output on the first try.
+2. **Iterate, don't generate once.** Use AI across multiple cycles. Expect to draft, check, refine, and re-check.
 
-3. **Validate, don't assume**: AI-generated insights should be validated with stakeholders and subject matter experts.
+3. **Validate, don't assume.** AI-generated insights should be confirmed with stakeholders and subject matter experts before they go into a PRD.
 
-4. **Focus on strategic work**: Let AI handle research and synthesis so you can spend more time on stakeholder engagement and strategic decisions.
+4. **Review every output.** The prompts in this lab will get you most of the way there. The last mile requires your judgment.
 
-Let's get started!
+---
+
+**Start with:** [Phase 1 — Discovery](discovery.md)

@@ -1,26 +1,14 @@
-# Refinement & Quality Checks
+﻿# Phase 5: Refinement & Quality Checks
 
+**Goal:** Systematically review your PRD for completeness, consistency, clarity, and stakeholder-readiness before it goes to formal review.
 
-## From Draft to Ready
-
-You've drafted your PRD - now it's time to polish it. This is where AI acts as your quality assurance partner, catching gaps, inconsistencies, and ambiguities that are easy to miss when you've been deep in document creation.
-
-Think of it as having an experienced colleague review your work before it goes to stakeholders.
-
-## Why Quality Checks Matter
-
-A high-quality PRD:
-
-- **Reduces back-and-forth**: Stakeholders can approve rather than question
-- **Prevents scope creep**: Clear requirements reduce misinterpretation
-- **Enables accurate estimation**: Engineering teams can plan confidently
-- **Serves as single source of truth**: Everyone refers to the same document
+---
 
 ## Quality Check 1: Completeness Assessment
 
 ### Ensure All Sections Are Covered
 
-```{.markdown}
+```text
 **Example Prompt: Completeness Check**
 
 Review this PRD for a customer service chatbot and identify:
@@ -41,15 +29,14 @@ Current PRD:
 Provide a detailed gap analysis.
 ```
 
-**Expected Output:**
-- Section completeness checklist
-- Underdeveloped areas flagged
-- Anticipated questions from different audiences
-- Missing sections identified
+**After you run this:**
+
+- Work through the gap analysis and address each item: either add the missing content or document why it doesn't apply to your project.
+- Re-run a targeted completeness check after filling gaps to verify.
 
 ### Deep Dive on Gaps
 
-```{.markdown}
+```text
 **Example Prompt: Section Development**
 
 For the [Technical Architecture] section that you identified as 
@@ -66,24 +53,11 @@ Provide:
 5. Questions this section should answer but doesn't yet
 ```
 
-**Expected Output:**
-- Specific content gaps within sections
-- Recommendations for expansion
-- Cross-reference suggestions
-- Question-driven improvement guide
+**After you run this:**
 
-### Common Gaps AI Catches:
+- Be specific in your follow-up prompt: the more precisely you describe what the section currently says and what it's meant to accomplish, the better the suggestions.
 
-- **Success metrics defined** but no baseline or measurement plan
-- **Functional requirements listed** but no acceptance criteria
-- **Technical architecture described** but no scalability considerations
-- **Integration points mentioned** but no data flow specifications
-- **User personas defined** but no journey maps or workflows
-- **Timeline provided** but no dependencies or critical path
-- **Risks identified** but no mitigation plans
-- **Budget mentioned** but no breakdown or contingency
-
-### Output for PRD:
+### Output for Your PRD
 
 - Gap analysis report
 - Checklist of sections to expand
@@ -93,7 +67,7 @@ Provide:
 
 ### Ensure Alignment Across Sections
 
-```{.markdown}
+```text
 **Example Prompt: Consistency Check**
 
 Review this PRD for internal consistency:
@@ -119,33 +93,22 @@ Identify any contradictions, misalignments, or logical inconsistencies.
 For each issue, suggest how to resolve it.
 ```
 
-**Expected Output:**
+**After you run this:**
 
-- Consistency issues flagged by type
-- Contradiction identification
-- Resolution recommendations
-- Priority for addressing each issue
+- Address inconsistencies in order of severity. A misalignment between timeline and scope is a blocker; a missing cross-reference is not.
+- If you find a fundamental conflict (e.g., requirements that are impossible given the stated architecture), revisit the affected section before moving on.
 
-### Example Inconsistencies AI Finds:
-
-- **Business objective**: "Reduce support costs by 30%" but **success metrics** don't include cost tracking
-- **Requirement**: "Real-time responses" but **architecture** shows batch processing
-- **Risk**: "SharePoint content quality issues" but **no requirements** for content governance
-- **Timeline**: "3-month implementation" but **40+ complex requirements** listed
-- **Scope**: "Pilot for orthopedic products only" but **requirements** mention cross-product integration
-
-### Output for PRD:
+### Quality Check 2 Output
 
 - Consistency issues report
 - Alignment recommendations
 - Sections requiring revision
-- Cross-reference updates needed
 
 ## Quality Check 3: Requirements Clarity & Testability
 
 ### Make Requirements Unambiguous and Verifiable
 
-```{.markdown}
+```text
 **Example Prompt: Requirements Clarity Check**
 
 Review these requirements for clarity and testability:
@@ -171,40 +134,20 @@ For problematic requirements:
 - Offer test cases that would validate it
 ```
 
-**Expected Output:**
+**After you run this:**
 
-- Requirements marked as clear vs. needs refinement
-- Specific rewrites for ambiguous requirements
-- Acceptance criteria for each requirement
-- Test case examples
+- Rewrite any requirement that relies on subjective language ("fast", "easy", "good") using the AI's more specific alternatives.
+- Make sure every must-have requirement has an acceptance criterion before the PRD goes to engineering.
 
-### Example Transformations:
+### Quality Check 3 Output
 
-**Before (Vague):**
-> "The chatbot should respond quickly to user queries"
-
-**After (Clear & Testable):**
-> "The chatbot shall provide an initial response within 2 seconds for 95% of queries, measured at the 95th percentile over a 24-hour period. Response time is measured from query submission to first token of response."
-
----
-
-**Before (Ambiguous):**
-> "Support multiple languages"
-
-**After (Specific):**
-> "Support English, Spanish, and French for text input and output with 90%+ translation accuracy measured against professional human translator benchmarks for medical device terminology."
-
----
-
-**Before (Untestable):**
-> "Provide a good user experience"
-
-**After (Measurable):**
-> "Achieve System Usability Scale (SUS) score of 75+ and Customer Satisfaction (CSAT) score of 4.0+ out of 5.0 in post-interaction surveys with minimum 100 responses."
+- Updated requirements with clear acceptance criteria
+- Test cases for validation
+- Traceability to objectives
 
 ### Refinement Prompt
 
-```{.markdown}
+```text
 **Example Prompt: Requirement Refinement**
 
 These requirements are vague or untestable:
@@ -224,23 +167,20 @@ Context: Healthcare customer service chatbot with SharePoint
 integration, must be HIPAA compliant.
 ```
 
-**Expected Output:**
-- Refined requirement statements
-- Measurable acceptance criteria
-- Test validation approaches
-- Related requirements surfaced
+**After you run this:**
 
-### Output for PRD:
+- Review the refined requirements against the originals — make sure the meaning wasn't changed in ways stakeholders haven't approved.
+
+### Quality Check 3 Refinement Output
+
 - Updated requirements with clear acceptance criteria
 - Test cases for validation
-- Traceability to objectives
-- Implementation guidance
 
 ## Quality Check 4: Traceability Analysis
 
 ### Ensure Every Requirement Has Business Value
 
-```{.markdown}
+```text
 **Example Prompt: Traceability Matrix**
 
 Create a traceability matrix showing:
@@ -275,41 +215,26 @@ Format as a matrix and provide gap analysis.
 **Expected Output:**
 
 | Business Objective | User Need | Requirement | Success Metric |
-|-------------------|-----------|-------------|----------------|
+| --- | --- | --- | --- |
 | Reduce support costs 30% | Quick access to product docs | SharePoint search <3sec | 40% deflection rate |
 | Improve satisfaction | 24/7 availability | Always-on chatbot | CSAT 4.0+ |
 
-Plus:
-- Orphaned requirements (no clear business value)
-- Missing requirements (objectives not supported)
-- Unmeasured requirements (no success criteria)
+**After you run this:**
 
-### Example Traceability Chain:
+- Remove or explicitly descope any "orphaned" requirements that can't be traced to a business objective — these are scope creep candidates.
+- For any broken chains, either fill the gap or escalate the decision to stakeholders.
 
-✅ **Complete Chain:**
-
-- **Business Objective**: Reduce support costs by 30%
-- **User Need**: Support agents need quick access to product documentation
-- **Requirement**: Chatbot searches SharePoint and returns relevant documents within 3 seconds
-- **Success Metric**: 40% of inquiries deflected from human agents
-
-❌ **Broken Chain:**
-
-- **Requirement**: "Support voice input"
-- **Missing**: What business objective does this support? What user need? How do we measure success?
-
-### Output for PRD:
+### Quality Check 4 Output
 
 - Traceability matrix
 - Requirement prioritization validation
-- Scope rationalization (remove orphans)
-- Gap identification (add missing links)
+- Gap identification
 
 ## Quality Check 5: Assumption & Dependency Validation
 
 ### Make the Implicit Explicit
 
-```{.markdown}
+```text
 **Example Prompt: Assumption Identification**
 
 Based on this PRD, what assumptions are we making that aren't 
@@ -367,37 +292,33 @@ For each assumption/dependency:
 **Assumptions Table:**
 
 | Assumption | Category | Risk if Wrong | Validation Method | Owner |
-|-----------|----------|---------------|-------------------|-------|
+| --- | --- | --- | --- | --- |
 | SharePoint contains complete product docs | Data Quality | High | Content audit | CS Manager |
 | Users will refer customers to chatbot | User Behavior | Medium | Pilot user interviews | Training Lead |
 
 **Dependencies Table:**
 
 | Dependency | Type | Timeline | Owner | Risk |
-|-----------|------|----------|-------|------|
+| --- | --- | --- | --- | --- |
 | Azure OpenAI capacity allocation | Technical | Week 1 | IT Team | High |
 | Content review and cleanup | Data | Weeks 2-4 | CS Team | Medium |
 
-### Why This Matters:
+**After you run this:**
 
-Making assumptions explicit allows stakeholders to:
-- Validate or challenge them *before* implementation
-- Assign ownership for validation
-- Plan contingencies if assumptions prove wrong
-- Understand project risk profile
+- Assign an owner to each critical assumption before the PRD review. Unvalidated assumptions owned by no one are project risks.
+- If an assumption is untestable before the project starts, document it explicitly as a project risk and include a mitigation plan.
 
-### Output for PRD:
+### Quality Check 5 Output
 
 - **Assumptions Section**: Explicit list with validation plans
 - **Dependencies Section**: With ownership and timing
 - **Validation Plan**: How and when to verify assumptions
-- **Contingency Plans**: What if key assumptions are wrong
 
 ## Quality Check 6: Stakeholder Perspective Review
 
 ### Anticipate Stakeholder Reactions
 
-```{.markdown}
+```text
 **Example Prompt: Stakeholder Perspective Analysis**
 
 Review this PRD from different stakeholder perspectives:
@@ -449,16 +370,20 @@ For each perspective:
 Provide specific, actionable insights.
 ```
 
-**Expected Output:**
+**After you run this:**
 
-- Perspective-by-perspective analysis
-- Anticipated questions and concerns
-- Content gaps by audience
-- Messaging recommendations
+- For any audience where the AI flagged likely concerns, add preemptive content to your PRD or prepare a FAQ section.
+- If the engineering team would likely ask technical questions not answered by the current document, address them before the review.
+
+### Quality Check 6 Output
+
+- **Executive Summary**: Tailored to decision-makers
+- **Technical Appendix**: For deep-dive technical questions
+- **FAQ Section**: Preemptive responses to likely concerns
 
 ### Addressing Stakeholder Concerns
 
-```{.markdown}
+```text
 **Example Prompt: Pre-emptive FAQ**
 
 Based on the stakeholder analysis, create a FAQ section that 
@@ -484,25 +409,20 @@ Format as Q&A pairs that could be included in appendix or used in
 presentations.
 ```
 
-**Expected Output:**
+**After you run this:**
 
-- FAQ section addressing concerns
-- Talking points for stakeholder conversations
-- Risk communication strategies
-- Value proposition framing by audience
+- Add the FAQ to an appendix in your PRD or use the talking points to prepare for your review meeting.
 
-### Output for PRD:
+### Quality Check 6 Concerns Output
 
-- **Executive Summary**: Tailored to decision-makers
-- **Technical Appendix**: For deep-dive technical questions
-- **FAQ Section**: Pre-emptive responses to likely concerns
+- **FAQ Section**: Added as appendix
 - **Stakeholder Engagement Plan**: Who to brief, when, on what
 
 ## Quality Check 7: Readiness Assessment
 
 ### Is the PRD Ready for Stakeholder Review?
 
-```{.markdown}
+```text
 **Example Prompt: Readiness Scorecard**
 
 Assess this PRD's readiness for formal stakeholder approval using 
@@ -555,7 +475,7 @@ Provide an overall readiness recommendation:
 **Readiness Scorecard:**
 
 | Criterion | Status | Issues | Effort to Fix |
-|-----------|--------|--------|---------------|
+| --- | --- | --- | --- |
 | Completeness | ❓ | Missing deployment plan section | 2 hours |
 | Clarity | ✅ | Requirements well-defined | - |
 | Consistency | ❓ | Timeline/scope misalignment | 1 hour |
@@ -566,34 +486,22 @@ Provide an overall readiness recommendation:
 
 **Overall Recommendation:** Needs Work - Address risk mitigation and clarify dependencies before stakeholder review (estimated 1 day)
 
-### Output:
-- Readiness determination
-- Priority fixes list
-- Time estimate to readiness
-- Go/no-go recommendation for review
+**After you run this:**
+
+- If the recommendation is "Needs Work", treat the identified gaps as a concrete to-do list before scheduling the stakeholder review.
+- Use the scorecard as a shared artifact with your team to align on what's blocking approval.
+
+### Quality Check 7 Output
+
+- Readiness recommendation
+- Priority fixes list with effort estimates
+- Go/no-go decision for review
 
 ## The Iterative Refinement Loop
 
-**Present This Workflow:**
+This is not a one-time pass. After running all seven quality checks, use this prompt to consolidate and prioritize what to fix:
 
-**Draft → Quality Check → Refine → Quality Check → Stakeholder Preview → Final Polish**
-
-Not a one-time pass, but iterative improvement.
-
-### Practical Workflow:
-
-1. **Run All Quality Checks** (in parallel)
-   - Completeness
-   - Consistency
-   - Clarity
-   - Traceability
-   - Assumptions
-   - Stakeholder perspective
-   - Readiness
-
-2. **Prioritize Findings**
-
-```{.markdown}
+```text
 **Example Prompt: Issue Prioritization**
 
 Here are issues identified across multiple quality checks:
@@ -621,95 +529,25 @@ For each priority tier, provide:
 - Owner/action
 ```
 
-3. **Create Action Plan**
+**After you run this:**
 
-**Expected Output:**
-- Prioritized issue list
-- Estimated effort for each
-- Dependencies (what blocks what)
-- Clear ownership
-- Timeline to completion
+- Address blockers first. Re-run targeted quality checks on changed sections before moving to lower-priority fixes.
+- Keep iterating until the readiness scorecard gives a "Schedule Review" recommendation.
 
-4. **Execute Fixes and Re-Check**
-   - Address blockers first
-   - Run targeted quality checks on changed sections
-   - Verify fixes didn't introduce new issues
-   - Iterate until ready
+## Wrap-Up
 
-## Before/After: The Quality Check Value
+You've now completed all five phases of the AI-accelerated PRD workflow. Here's what you practiced:
 
-**Before AI Quality Checks:**
+| Phase | Skill |
+| --- | --- |
+| Discovery | Building domain knowledge and structured interview guides with AI |
+| Synthesis | Extracting and organizing requirements from messy discovery materials |
+| Market Analysis | Validating requirements against competitive benchmarks and industry standards |
+| Risk Analysis | Surfacing domain-specific risks and connecting them back to requirements |
+| Refinement | Systematically checking a PRD for completeness, consistency, and clarity |
 
-- Rely on personal experience for what to check
-- Easy to miss inconsistencies when deep in the document
-- No systematic completeness validation
-- Stakeholder reviews surface gaps → rework loops
-- Quality varies based on SO experience level
-- First review rarely leads to approval
+### Going Further
 
-**With AI Quality Checks:**
-
-- Comprehensive, systematic review every time
-- Fresh perspective catches issues you've become blind to
-- Consistent quality bar regardless of experience
-- Stakeholder reviews focus on decisions, not gaps
-- Higher first-pass approval rate
-- More time spent on strategy, less on fixing basics
-
-**The Result**: PRDs that are ready for approval, not just ready for feedback.
-
-## Real Example for Your Deck
-
-**Show the transformation:**
-
-### Draft Requirement (Before):
-> "The chatbot should be easy to use and provide good answers quickly"
-
-### After Clarity Check:
-> "The chatbot shall:
-> - Achieve SUS (System Usability Scale) score of 75+ in user testing
-> - Provide initial response within 2 seconds for 95% of queries
-> - Answer queries correctly in 85%+ of cases, measured by user feedback (thumbs up/down)"
-
-### Linked to Success Metrics:
-> "Success Metric: CSAT score 4.0+ correlates with SUS 75+, 2sec response, 85%+ accuracy"
-
-### Traced to Business Objective:
-> "Business Objective: Improve customer satisfaction → User Need: Fast, accurate self-service → This Requirement → This Metric"
-
-**This makes the value tangible and concrete.**
-
-## Summary: The Complete Quality Workflow
-
-1. **Completeness**: All sections present and developed
-2. **Consistency**: No contradictions or misalignments
-3. **Clarity**: Requirements are specific and testable
-4. **Traceability**: Every requirement has business value
-5. **Assumptions**: Implicit made explicit
-6. **Stakeholder Perspective**: Anticipate and address concerns
-7. **Readiness**: Go/no-go decision for review
-
-**Timeline**: 1-2 days of quality checks and refinement vs. weeks of stakeholder rework
-
-**Result**: First stakeholder review focuses on strategic decisions, not document gaps. Higher approval rate, faster time to project start.
-
----
-
-## Congratulations!
-
-You now have a complete, market-informed, risk-aware, high-quality PRD ready for stakeholder approval. The AI-accelerated approach has compressed what traditionally takes 4-6 weeks into 2 weeks, while improving quality and coverage.
-
-**Your PRD includes:**
-
-- ✅ Comprehensive requirements from discovery
-- ✅ Market-validated feature prioritization
-- ✅ Risk analysis with mitigation plans
-- ✅ Clear success metrics and business case
-- ✅ Quality-checked and stakeholder-ready
-
-**Next steps:**
-
-- Schedule stakeholder review
-- Prepare presentation materials
-- Be ready for strategic discussions (not gap-filling)
-- Get approval and move to implementation!
+- Compare two versions of a requirement — one from your first draft, one after running Quality Check 3 — and notice what changed.
+- Run the readiness scorecard on a real PRD from a past project and see how it scores.
+- Try running all seven quality checks on a single PRD section back-to-back and see what each one catches that the others missed.

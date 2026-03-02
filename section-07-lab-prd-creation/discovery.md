@@ -1,13 +1,8 @@
-# Discovery Acceleration with AI
+﻿# Phase 1: Discovery
 
-## Why Discovery Matters
+**Goal:** Build the context, questions, and frameworks you need before and during stakeholder conversations — so your discovery is faster, more comprehensive, and less dependent on personal experience alone.
 
-Discovery is where you build the foundation for your PRD. The quality of your requirements, the accuracy of your risk assessment, and the feasibility of your solution all depend on effective discovery. AI can help you:
-
-- Prepare more thoroughly for stakeholder conversations
-- Ask better questions informed by domain expertise
-- Synthesize findings in real-time
-- Identify gaps before they become problems
+---
 
 ## Phase 1: Internal Discovery (Before Client Conversations)
 
@@ -15,12 +10,13 @@ Discovery is where you build the foundation for your PRD. The quality of your re
 
 Before jumping into external research, understand what your organization has already built or learned.
 
-**Key Questions:**
-- What has Slalom already built in this space?
-- What patterns exist in our practice areas?
-- Who at Slalom has done similar work?
+**Key questions to ask your internal team:**
 
-```{.markdown}
+- What has your organization already built in this space?
+- What patterns exist in your practice areas?
+- Who on your team has done similar work?
+
+```text
 **Example Prompt: Preparing for Internal Conversations**
 
 I'm about to talk to our team implementing Azure Foundry for customer 
@@ -42,7 +38,7 @@ Focus on:
 
 Before stakeholder conversations, use AI to quickly build domain knowledge.
 
-```{.markdown}
+```text
 **Example Prompt: Domain Research**
 
 I'm meeting with the Customer Service Director at a medical device 
@@ -57,17 +53,17 @@ Please help me understand:
 Provide a concise overview that will help me ask informed questions.
 ```
 
-**Expected Output:**
-- Domain-specific pain points
-- Regulatory landscape overview
-- Common workflows and processes
-- Industry terminology and concepts
+**After you run this:**
+
+- Skim the output for accuracy — AI may not know your specific regulatory context. Correct any gaps.
+- Save the overview as a reference before your stakeholder meeting.
+- Highlight 2–3 domain-specific terms or concepts to work into your questions naturally.
 
 ### Generating Stakeholder-Specific Interview Guides
 
 Create targeted question sets for different stakeholder types.
 
-```{.markdown}
+```text
 **Example Prompt: IT/Technical Team Interview Guide**
 
 I'm meeting with an IT team working on AI innovation at a healthcare 
@@ -97,10 +93,16 @@ Generate an interview guide covering:
 Format as open-ended questions that encourage detailed responses.
 ```
 
-```{.markdown}
+**After you run this (IT/Technical guide):**
+
+- Review each question — remove any that are too generic or already answered.
+- Add questions specific to the technical constraints you already know about.
+- Flag any questions that might feel threatening to the stakeholder and soften the framing.
+
+```text
 **Example Prompt: Business Stakeholder Interview Guide**
 
-I'm meeting with Customer Service Leadership at a healthcare company 
+I'm meeting with Customer Service Leadership at a healthcare company
 about implementing an AI chatbot.
 
 Generate an interview guide covering:
@@ -126,11 +128,10 @@ Generate an interview guide covering:
 Include follow-up questions for common responses.
 ```
 
-**Expected Output:**
-- 15-25 targeted questions per stakeholder type
-- Organized by theme
-- Balance of open-ended and specific questions
-- Follow-up prompts for deeper exploration
+**After you run both guides:**
+
+- Combine the most important questions from each into a single prioritized list for your meeting.
+- Aim for 10–15 questions per stakeholder — enough to drive a 45–60 minute conversation without rushing.
 
 ## Phase 3: During and After Stakeholder Conversations
 
@@ -138,7 +139,7 @@ Include follow-up questions for common responses.
 
 Transform conversational notes into structured insights.
 
-```{.markdown}
+```text
 **Example Prompt: Extract Requirements from Notes**
 
 Here are my notes from a stakeholder interview:
@@ -156,15 +157,15 @@ Please:
 Format as a structured list.
 ```
 
-**Expected Output:**
-- Categorized requirements list
-- Priority levels assigned
-- Source attribution
-- Clarification questions
+**After you run this:**
+
+- Review the extracted requirements and correct any misinterpretations.
+- For anything marked ambiguous, write down the clarifying question you'll ask in the next conversation.
+- Add requirements you recall from the meeting that the AI missed.
 
 ### Identify Conflicts Early
 
-```{.markdown}
+```text
 **Example Prompt: Identify Requirement Conflicts**
 
 Based on these requirements from different stakeholders:
@@ -188,10 +189,10 @@ Please identify:
 For each conflict, suggest questions to resolve it.
 ```
 
-**Expected Output:**
-- Conflict analysis
-- Impact assessment
-- Clarifying questions for next conversations
+**After you run this:**
+
+- Prioritize the conflicts by how much they'd affect scope or architecture.
+- Schedule follow-up questions with the right stakeholders to resolve the most critical conflicts before drafting begins.
 
 ## Phase 4: Gap Identification
 
@@ -199,7 +200,7 @@ For each conflict, suggest questions to resolve it.
 
 Ensure you've covered all necessary areas before moving forward.
 
-```{.markdown}
+```text
 **Example Prompt: Gap Analysis**
 
 I'm gathering requirements for a customer service chatbot for a 
@@ -221,11 +222,10 @@ What critical areas haven't been adequately addressed? Consider:
 For each gap, provide specific questions to ask stakeholders.
 ```
 
-**Expected Output:**
-- List of missing requirement categories
-- Specific gaps within covered areas
-- Follow-up questions for stakeholders
-- Priority level for addressing each gap
+**After you run this:**
+
+- For each gap: either schedule a follow-up question, or note it as an open item in your discovery notes.
+- Don't wait until synthesis to surface gaps — resolve what you can now.
 
 ## Phase 5: Building Your PRD Foundation
 
@@ -233,7 +233,7 @@ For each gap, provide specific questions to ask stakeholders.
 
 Before writing the full PRD, organize your findings into a logical structure.
 
-```{.markdown}
+```text
 **Example Prompt: PRD Structure from Discovery**
 
 Based on these discovery materials:
@@ -256,11 +256,11 @@ For each section, note what information I already have and what still
 needs to be gathered or validated.
 ```
 
-**Expected Output:**
-- Complete PRD outline
-- Content mapping (what goes where)
-- Gap identification by section
-- Next steps for completion
+**After you run this:**
+
+- Review what the AI flagged as already known vs. still needed.
+- Use the "still needed" list to guide your remaining stakeholder conversations.
+- This outline becomes your starting point for Phase 2.
 
 ## The Meta Question
 
@@ -269,27 +269,20 @@ End every stakeholder conversation with this powerful question:
 > **"If you were in my shoes starting this discovery process, what's the one thing you'd make sure to understand or validate early that would save headaches later?"**
 
 This often surfaces:
+
 - Unwritten organizational rules
 - Political dynamics
 - Technical gotchas
 - Past project failures and lessons learned
 
-## Workflow Summary
+## Reflection
 
-**Before AI:**
-- Generic questions based on personal experience
-- Sequential information gathering
-- Days to synthesize findings
-- Easy to miss domain-specific considerations
+Before moving on to Phase 2, consider:
 
-**With AI:**
-- Domain-informed, stakeholder-specific questions
-- Real-time synthesis during discovery
-- Immediate gap identification
-- Comprehensive coverage across areas
+- Which stakeholder conversation gave you the most useful signal? Why?
+- What gaps or conflicts did you surface that you wouldn't have caught without AI assistance?
+- Is there any area where you still feel uncertain about the requirements?
 
-**Result**: Faster, more thorough discovery that sets up the rest of the PRD for success.
+---
 
-## Next Steps
-
-Once you've completed discovery, move to [The Synthesis Phase](synthesis.md) to transform your findings into structured PRD content.
+**Next:** [Phase 2 — Synthesis](synthesis.md)
