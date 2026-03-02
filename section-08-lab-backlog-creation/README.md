@@ -1,4 +1,4 @@
-## Prompting Guide for Epic and Story Assets
+## Lab Exercise: Prompting Guide for Epic and Story Assets
 
 ### Purpose
 - Provide a repeatable approach for generating epic and story templates (plus completed artifacts) from any product requirements source.
