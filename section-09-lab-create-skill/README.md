@@ -1,7 +1,9 @@
 # Lab Walkthrough: AI Skills for Product Managers
 
-**Format:** Self-guided, hands-on lab
-**Duration:** 90-120 minutes (work at your own pace)
+**Objective:** Build and customize reusable AI skills — packaged workflows that go beyond saved prompts — using a real discovery transcript, an existing skill library, and a task from your own work.
+
+**Estimated time:** 90–120 minutes
+
 **Prerequisites:** An AI coding assistant installed and working (see [Setup Guide](#setup))
 
 ---
@@ -26,7 +28,7 @@ You'll leave with working skills you can use on your own projects starting tomor
 You'll need one of the following tools installed. Follow the guide for your tool:
 
 | Tool | Setup Guide |
-|------|-------------|
+| --- | --- |
 | GitHub Copilot | [Setup Instructions](setup/github-copilot-setup.md) |
 | Claude Code | [Setup Instructions](setup/claude-code-setup.md) |
 | OpenCode | [Setup Instructions](setup/opencode-setup.md) |
@@ -56,7 +58,7 @@ You've used saved prompts — slash commands in Copilot or Claude Code that stor
 
 A skill is a folder:
 
-```
+```text
 my-skill/
   ├── SKILL.md        Required: instructions + metadata
   ├── scripts/         Optional: code for precision work (math, APIs)
@@ -67,7 +69,7 @@ my-skill/
 Skills live in a specific folder depending on your tool:
 
 | Tool | Skills Location |
-|------|----------------|
+| --- | --- |
 | GitHub Copilot | `.github/skills/` |
 | Claude Code | `.claude/skills/` |
 | OpenCode | `.opencode/skills/` |
@@ -87,15 +89,21 @@ This repo includes a pre-built skill called `brief-builder`. It builds product b
 
 Open your AI coding assistant and give it this prompt:
 
-```
+```text
 Use the brief builder skill to create a product brief from this discovery
 transcript: "transcript/03-intro-call-marys-place.txt"
 ```
 
 > **Tool-specific tips:**
+>
 > - **Claude Code:** If the brief-builder skill is registered, you can type `/brief-builder` and reference the transcript. Or just describe what you need — the skill's description will trigger it.
 > - **GitHub Copilot:** You may need to reference the skill explicitly: `Read ".github/skills/brief-builder/SKILL.md" for your instructions, then analyze the transcript.` If your skills are in `.github/skills/`, Copilot should find them automatically.
 > - **OpenCode:** Reference the files using your tool's file-referencing syntax.
+
+**After you run this:**
+
+- The AI should present a summary of what it found in the transcript — personas, problem areas, capabilities, and any quantified metrics — before generating anything. If it jumps straight to drafting a brief, re-read the skill instructions and prompt again.
+- You should see the AI ask you which section to work on first, not produce a complete output all at once. That conversational handoff is the main thing to verify.
 
 ### What to Expect
 
@@ -103,7 +111,7 @@ The skill works in phases:
 
 **Phase 1 — Transcript analysis.** The AI reads the transcript and presents what it found: personas identified, features mentioned, problems discussed, metrics referenced. Something like:
 
-```
+```text
 I've analyzed the transcript. I found:
 • 4 distinct user types (case managers, families, operations staff, donors)
 • 2 major problem areas (inventory management, intake complexity)
@@ -132,17 +140,22 @@ Choose a section to start with. Personas are often easiest. The AI will:
 
 This is where the section-by-section approach pays off. Instead of reading a 10-page brief looking for problems, you're reviewing 3-4 personas and giving surgical feedback. Try giving it direction:
 
-```
+```text
 Merge the first two personas — they're both case managers with slightly
 different titles. And the "donor" persona feels like a stretch from this
 transcript. Remove it for now.
 ```
 
+**After you run this:**
+
+- Your feedback should produce a revised draft — not a full rewrite. If the AI regenerated the whole brief instead of adjusting just that section, the skill's guardrails may not be working as expected.
+- Before confirming a section, ask yourself: does this accurately reflect what was said in the transcript, or did the AI fill in gaps? Push back on anything you can't trace to the conversation.
+
 ### Exercise 1.3: See Progress Tracking
 
 After confirming a section, notice how the skill tracks state:
 
-```
+```text
 Progress so far:
 ✓ Personas (3 personas defined)
 ○ Features (not started)
@@ -156,6 +169,7 @@ Work through one more section if time allows. The point isn't to finish the brie
 ### Checkpoint
 
 At this point you should have:
+
 - [x] Experienced a multi-step, conversational skill workflow
 - [x] Seen the AI use reference material (example briefs) to match quality standards
 - [x] Directed the workflow — choosing sections, giving feedback, confirming output
@@ -174,7 +188,7 @@ At this point you should have:
 
 Look at the brief-builder's folder structure:
 
-```
+```text
 .github/skills/brief-builder/
   ├── SKILL.md
   ├── references/
@@ -193,7 +207,7 @@ Notice what's in each folder:
 
 Open the skill definition:
 
-```
+```text
 .github/skills/brief-builder/SKILL.md
 ```
 
@@ -213,13 +227,14 @@ Read through it and notice:
 
 Now look at a simpler skill:
 
-```
+```text
 .github/skills/meeting-notes/SKILL.md
 ```
 
 This skill transforms meeting transcripts into feature-organized notes. It's a single SKILL.md — no references, no assets, no scripts. It's closer to a sophisticated saved prompt.
 
 Notice the difference in complexity:
+
 - **Brief-builder:** Full folder with references and assets, conversational multi-session workflow, progress tracking, save/resume
 - **Meeting-notes:** Single file, focused workflow (identify features → confirm with user → extract details per feature)
 
@@ -237,6 +252,7 @@ Skills exist on a spectrum. A simple skill is a well-structured SKILL.md — bet
 **Time:** ~40 minutes
 
 **Here's what you'll do:**
+
 1. Run the meeting-notes skill to establish a baseline
 2. Pick a modification that matches your workflow
 3. Edit the skill, test it, refine it — the iteration loop
@@ -246,7 +262,7 @@ Skills exist on a spectrum. A simple skill is a well-structured SKILL.md — bet
 
 Run the meeting-notes skill so you have a baseline to compare against:
 
-```
+```text
 Use the meeting notes skill to analyze this transcript:
 "transcript/03-intro-call-marys-place.txt"
 ```
@@ -254,6 +270,11 @@ Use the meeting notes skill to analyze this transcript:
 The skill will identify the discrete features/topics discussed in the transcript, ask you to confirm or adjust that list, then extract requirements, decisions, action items, and open questions organized by feature.
 
 Pay attention to what the output includes — and what's missing that you'd want for your actual work.
+
+**After you run this:**
+
+- Write down one or two things you'd change about the output before reading the modification options below. Your own instinct about what's missing is more useful than picking from a menu.
+- Note the format: feature-first organization, with requirements, decisions, and action items nested under each feature. This structure is what you'll be extending.
 
 ### Exercise 3.2: Pick a Modification
 
@@ -332,7 +353,7 @@ Think about what was missing from the baseline output. Here are a few ideas — 
 
 Now modify the skill. Ask your AI assistant to use the skill-creator:
 
-```
+```text
 Use the skill creator to add [your chosen option] to the meeting-notes skill
 at .github/skills/meeting-notes/SKILL.md
 ```
@@ -341,10 +362,16 @@ You can also edit the SKILL.md by hand if you prefer — it's just a markdown fi
 
 **Review the changes**, then test the modified skill:
 
-```
+```text
 Use the meeting notes skill to analyze this transcript:
 "transcript/03-intro-call-marys-place.txt"
 ```
+
+**After you run this:**
+
+- Did the new section appear in the output? If not, the instructions may not be specific enough — add a concrete example of what good output looks like directly in the SKILL.md.
+- Did anything break? Verify the core extraction (requirements, decisions, action items) is intact.
+- Compare the output to your baseline from Exercise 3.1 and check that the modification adds value without bloat.
 
 ### Exercise 3.4: Review and Refine
 
@@ -356,7 +383,7 @@ Check the output:
 
 Edit the SKILL.md based on what you saw and re-test. When you're happy with the result, commit:
 
-```
+```text
 Commit the meeting-notes skill changes with message
 "Add [your modification] to meeting-notes skill"
 ```
@@ -369,16 +396,17 @@ Commit the meeting-notes skill changes with message
 
 See how your skill evolved:
 
-```
+```text
 Show me the git log for .github/skills/meeting-notes/SKILL.md
 and diff each version to summarize what changed
 ```
 
 That's version-controlled prompt engineering — each change is trackable, diffable, and reversible.
 
-### Checkpoint
+### Part 3 Checkpoint
 
 At this point you should have:
+
 - [x] A customized meeting-notes skill with a new capability
 - [x] Git history showing how your skill evolved through iteration
 - [x] Experience with the test → identify gap → fix → re-test cycle
@@ -402,16 +430,25 @@ Pick a task you do repeatedly. Start a new conversation with your AI assistant a
 
 Don't rush this — the conversation itself is the raw material.
 
+**After you run this:**
+
+- Before moving on, count how many rounds of feedback it took to get to output you were happy with. That number is a rough signal of how much structured guidance the skill needs to encode.
+
 ### Exercise 4.2: Capture It as a Skill
 
 Once you have output you're satisfied with, stay in the same conversation and prompt:
 
-```
+```text
 Use the skill creator to turn this conversation into a reusable skill.
 Ask me any clarifying questions before continuing.
 ```
 
 The skill creator will look at the instructions and refinements you gave during the conversation and distill them into a SKILL.md. The clarifying questions matter — it might ask about edge cases, output format preferences, or which parts of your feedback should become permanent guardrails. Answer them carefully. This is where ad-hoc iteration becomes a repeatable process.
+
+**After you run this:**
+
+- Read through the generated SKILL.md before testing it. Check that your most important refinements — the ones that changed the output the most — made it in. If they didn't, add them manually.
+- If the skill creator asked a clarifying question you weren't sure how to answer, that's a signal there's an edge case in your workflow you haven't thought through yet.
 
 ### Exercise 4.3: Test It
 
@@ -423,10 +460,20 @@ When it works, commit it. You now have a skill that captures what used to take m
 
 ---
 
+## Reflection
+
+Before wrapping up, consider:
+
+- Which part of the lab surprised you most — using a skill, reading how it works, or building your own?
+- When you ran Exercise 4.1, how many rounds of iteration did it take? What does that tell you about how much structure the skill needs to encode?
+- What's the next recurring task in your own work that you'd turn into a skill?
+
+---
+
 ## What You Built Today
 
 | Artifact | What It Does |
-|----------|-------------|
+| --- | --- |
 | **Product brief (partial)** | Started from a real transcript using the brief-builder's conversational workflow |
 | **Customized meeting-notes skill** | Your version — with the specific outputs your team needs |
 | **Your own skill** | A new skill built from a real prompt conversation — your first from-scratch creation |
@@ -458,4 +505,4 @@ These are real tools you can use starting tomorrow. Copy the skill folders into 
 
 ---
 
-*Section 10 — Slalom SO AI Enablement Training*
+**Next:** Section 10 — Slalom SO AI Enablement Training
