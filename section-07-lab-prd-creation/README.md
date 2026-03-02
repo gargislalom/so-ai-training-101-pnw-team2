@@ -1,5 +1,5 @@
 
-# Creating PRDs with AI: A Guide for Solution Owners
+# Lab Exercise: Creating PRDs with AI (A Guide for Solution Owners)
 
 
 ## Overview
