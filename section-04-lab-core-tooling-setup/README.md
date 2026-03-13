@@ -14,6 +14,7 @@ By completing this lab, you will be able to:
 - Install and verify Git
 - Understand basic Git concepts and commands
 - Request, install, and activate GitHub Copilot in VS Code
+- Create your initial Context Hub folder structure in VSCode
 
 ---
 
