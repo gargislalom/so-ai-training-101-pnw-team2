@@ -32,19 +32,33 @@ By completing this lab, you will be able to:
 
 1. Open a web browser.
 2. Go to: <https://code.visualstudio.com/>
-3. Download the macOS version of Visual Studio Code.
+3. Download the version for your operating system:
+   - **Mac**: Download the macOS version (`.zip`)
+   - **Windows**: Download the Windows version (`.exe` installer)
 
 ### Step 2: Install VS Code
 
+**Mac:**
 1. Locate the downloaded `.zip` file.
 2. Unzip the file.
 3. Drag **Visual Studio Code.app** into your **Applications** folder.
 
+**Windows:**
+1. Locate the downloaded `.exe` installer.
+2. Double-click the installer and follow the setup wizard.
+3. Accept the default options (adding VS Code to PATH is recommended).
+
 ### Step 3: Launch VS Code
 
+**Mac:**
 1. Open **Applications**.
 2. Double-click **Visual Studio Code**.
 3. When prompted, allow VS Code to open.
+
+**Windows:**
+1. Open the **Start Menu**.
+2. Search for **Visual Studio Code**.
+3. Click to launch it, or use the desktop shortcut if one was created during install.
 
 ---
 
@@ -65,7 +79,9 @@ Search for and install each of the following:
 
 ### Step 6: Apply a Theme (Optional)
 
-1. Press `Cmd + Shift + P`.
+1. Open the Command Palette:
+   - **Mac**: Press `Cmd + Shift + P`
+   - **Windows**: Press `Ctrl + Shift + P`
 2. Type **Color Theme**.
 3. Select **One Dark Pro**.
 
@@ -75,15 +91,23 @@ Search for and install each of the following:
 
 ### Step 7: Check if Git Is Already Installed
 
+**Mac:**
 1. Open **Terminal** (Applications → Utilities → Terminal).
 2. Run:
-
    ```bash
    git --version
    ```
-
 3. If a version number appears, Git is installed.
-4. If not, follow the prompts to install Git.
+4. If not, follow the prompts to install Git via Xcode Command Line Tools.
+
+**Windows:**
+1. Open **PowerShell** (press `Win + R`, type `powershell`, and press Enter).
+2. Run:
+   ```bash
+   git --version
+   ```
+3. If a version number appears, Git is installed.
+4. If not, download and install Git from: <https://git-scm.com/download/win>. Accept the default options during setup. Git for Windows also installs **Git Bash**, which supports the same commands used in this lab.
 
 ### Step 8: Configure Git (First-Time Setup)
 
@@ -105,6 +129,8 @@ Confirm your name and email appear in the output.
 ---
 
 ## Part 4: Git Fundamentals (Hands-On)
+
+> **Windows users:** The commands below work in **PowerShell**, **Command Prompt**, or **Git Bash** (recommended, as it matches Mac/Linux behavior exactly).
 
 ### Step 10: Create a Practice Folder
 
