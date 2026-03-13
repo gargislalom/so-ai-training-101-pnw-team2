@@ -2,7 +2,7 @@
 
 ## Overview
 
-This lab walks you through a complete, step-by-step setup of **Visual Studio Code**, **Git**, and **GitHub Copilot**. By the end, you will have a working local development environment and understand the basics of version control and AI-assisted coding.
+This lab walks you through a complete, step-by-step setup of **Visual Studio Code**, **Git**, and **GitHub Copilot**. By the end, you will have a working local development environment and understand the basics of version control and AI-assisted coding. Additionally you will create your initial Context Hub folder structure.
 
 ---
 
@@ -182,7 +182,30 @@ git log
 
 ---
 
-## Part 7: Wrap-Up and Next Steps
+## Part 7: Initial Context Hub Folder Structure
+
+In this section you will create the initial folder structure for your context hub. This will give you defined locations to put your context files, and give the AI destinations for where to put newly created output. Your folder structure can be arranged a number of ways but we suggested creating a section for context files (input), AI created artifacts (output), and instruction files. You can do this by hand, or ask the AI to help create it for you
+
+### Option 1: Manual Creation
+
+- Create a folder called 'output' in the file explorer section of VSCode (left side panel)
+- Create any optional sub-divided folders you want within that original folder (common options are epics, stories, project documents, etc)
+- Create a folder called 'input' in the file explorer 
+- Create any optional sub-divided folders you want within that original folder (common options are meeting notes, mock ups, PRD's, etc)
+- Create an 'instructions' folder
+- For now I suggest leaving this section as a single folder. Your instructions will start off simple and there is no need to over-complicate this section before we've made anything.
+
+### Option 2: AI Generated Creation
+
+- Navigate to the chatbot pane on the right hand side of VSCode
+- Under the Chat section (the area where you type) you should see two small dropdowns for selecting your model and the mode for the AI. Make sure GitHub Copilot is in "Agent" mode in the left side dropdown. For the model, I suggest using a Claude based model, but any of them will work for this use case.
+- Next, prompt the AI to make the folder structure you want. I suggest playing around with your own prompt creation here, but in general a good starting place would be something like "I want to create a project that will allow me to make epics, stories, and project documents based on external context files. The files I provide will give context on my project details, and I want to use that context to make accurate output files. Create an empty folder structure to accomplish this goal. There should be three main sections. Input (my provided context files), output (AI generated documents made from that context), and instruction files (files used to define how that output should look and feel).
+
+If the AI makes any files for you I suggest you ask it to remove them in a follow up prompt. This initial lab section is only desgined to give you the structure for following labs.
+
+---
+
+## Part 8: Wrap-Up and Next Steps
 
 ### What You Completed
 
@@ -190,12 +213,14 @@ git log
 - Installed and configured Git
 - Practiced core Git commands
 - Installed and activated GitHub Copilot
+- Created your initial Context Hub Folder structure
 
 ### Suggested Next Steps
 
 - Read: *Pro Git Book* – Chapter 1
 - Explore Git concepts such as `diff`, `.gitignore`, and undoing changes
 - Practice using Copilot while writing real project code
+- Play around with different prompts to see different structure the AI will create until you find one you like
 
 ---
 
