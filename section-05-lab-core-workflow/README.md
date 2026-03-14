@@ -241,16 +241,33 @@ Read through the agent's suggestions. For each gap it identifies:
 
 **Goal:** Save your work to a local Git commit using VS Code's Source Control panel — mirroring how real TPM teams track context and artifact changes over time.
 
+> **What is a local commit?** A commit saves a snapshot of your changes to your *local* Git repository (on your machine). It does **not** automatically publish anything to GitHub. Think of it like saving a version of your work that Git can track and that you could push to a shared repo later. For this lab, a local commit is all you need.
+
+### Before You Start: Save Your Files
+
+Git tracks saved file changes — **unsaved files will not appear in Source Control.**
+
+- Press `Ctrl+S` (Windows) or `Cmd+S` (Mac) to save the current file.
+- Or save all open files at once: **File → Save All** (`Ctrl+K S` on Windows).
+
+Once your files are saved, proceed to the steps below.
+
 ### Steps
 
-1. Open the **Source Control** panel with `Ctrl+Shift+G` (or click the branching-icon in the Activity Bar).
-2. You will see a list of changed and new files under **Changes**. Review the list — you should see your three new context files, your updated `signal-assessment.md`, and any edits from Step 3.
-3. **Stage your changes:** Click the **`+`** icon next to each file, or click the **`+`** next to the "Changes" header to stage all at once.
-4. **Write a commit message** in the text box at the top of the Source Control panel. Choose a message that describes *what you did and why*. Examples:
+1. Open the **Source Control** panel with `Ctrl+Shift+G` (or click the branching icon in the Activity Bar on the left).
+
+2. You should see your changed files listed under **Changes**. You're looking for your three new context files, your updated `signal-assessment.md`, and any edits from Step 3.
+
+3. **Stage your changes:** Click the **`+`** icon next to each file you want to commit, or click the **`+`** next to the "Changes" header to stage everything at once. Staged files move to the **Staged Changes** section.
+
+4. **Write a commit message** in the text box at the top of the Source Control panel. Choose a message that describes what you did. Examples:
    - `chore: complete signal assessment for Mary's Place raw materials`
    - `feat: add distilled context files for org overview, challenges, and tech opportunities`
    - `refine: add open questions from gap analysis`
+
 5. **Commit** by clicking the **✓ Commit** button or pressing `Ctrl+Enter`.
+
+6. After committing, the files should disappear from the Changes list — this means your snapshot was saved successfully to your local Git history.
 
 > **Why this matters:** Meaningful commit messages create a readable history. Anyone who clones this repo later — including a future version of you — can see *why* these context files exist and what decisions led to them.
 
