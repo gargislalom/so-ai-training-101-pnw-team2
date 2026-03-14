@@ -17,7 +17,7 @@ Practice the core TPM workflow for building high-quality AI context from raw pro
 
 ### Option 1: Download as ZIP (Recommended)
 
-1. Go to the repository on GitHub.
+1. Go to the [so-ai-training-101 repository on GitHub](https://github.com/Slalom/so-ai-training-101).
 2. Click the green **Code** button near the top right.
 3. Select **Download ZIP**.
 4. Extract the ZIP file to a location on your machine.
