@@ -10,13 +10,22 @@ Before working with the agent, review each raw material file and assess its valu
 
 ---
 
-## Assessment Table
+## Assessment
 
-| File | Signal Rating | Rationale | Action |
-| --- | --- | --- | --- |
-| `raw-materials/01 Marys Place Organization.md` | | | |
-| `raw-materials/02 Marys Place Current Challenges.md` | | | |
-| `raw-materials/03 Intro Call with Marys Place.txt` | | | |
+### `raw-materials/01 Marys Place Organization.md`
+- **Signal Rating:** <!-- high-signal | maybe | noise -->
+- **Rationale:** 
+- **Action:** 
+
+### `raw-materials/02 Marys Place Current Challenges.md`
+- **Signal Rating:** <!-- high-signal | maybe | noise -->
+- **Rationale:** 
+- **Action:** 
+
+### `raw-materials/03 Intro Call with Marys Place.txt`
+- **Signal Rating:** <!-- high-signal | maybe | noise -->
+- **Rationale:** 
+- **Action:** 
 
 ---
 
