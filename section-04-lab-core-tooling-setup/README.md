@@ -177,7 +177,7 @@ git log
 ### Step 16: Submit a License Request
 
 1. Github Copilot licenses are available to request through the standard service now ticket flow.
-2. Service Now URL: <https://slalom.service-now.com/help?id=ec_dashboard_2024>
+2. Service Now URL: <a href="https://slalom.service-now.com/help?id=ec_dashboard_2024" target="_blank" rel="noopener noreferrer">https://slalom.service-now.com/help?id=ec_dashboard_2024</a>
 3. Watch Outlook for a confirmation email.
 
 ---
@@ -189,7 +189,7 @@ git log
 1. Open VS Code.
 2. Click the **Extensions** icon.
 
-### Step 18: Install GitHub Copilot Chat
+### Step 18: Install GitHub Copilot
 
 1. Search for **GitHub Copilot Chat**.
 2. Click **Install**.
@@ -239,7 +239,7 @@ If the AI makes any files for you I suggest you ask it to remove them in a follo
 - Installed VS Code
 - Installed and configured Git
 - Practiced core Git commands
-- Installed and activated GitHub Copilot Chat
+- Installed and activated GitHub Copilot
 - Created your initial Context Hub Folder structure
 
 ### Suggested Next Steps
