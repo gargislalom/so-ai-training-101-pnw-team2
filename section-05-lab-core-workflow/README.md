@@ -13,9 +13,61 @@ Practice the core TPM workflow for building high-quality AI context from raw pro
 
 ---
 
+## Getting the Lab Files
+
+### Option 1: Download as ZIP (Recommended)
+
+1. Go to the repository on GitHub.
+2. Click the green **Code** button near the top right.
+3. Select **Download ZIP**.
+4. Extract the ZIP file to a location on your machine.
+5. Open the extracted folder in VS Code: **File → Open Folder**.
+
+### Option 2: Clone via SSH (Optional - Advanced)
+
+Cloning via SSH keeps your local copy linked to the remote repository, allowing you to pull updates and push changes. This requires an SSH key to be set up with your GitHub account.
+
+#### Step 1: Check for an Existing SSH Key
+
+Open a terminal and run:
+
+```bash
+ls ~/.ssh
+```
+
+If you see files named `id_rsa` / `id_rsa.pub` or `id_ed25519` / `id_ed25519.pub`, you already have a key. Skip to Step 3.
+
+> **What are these files?** These are the default names SSH uses when generating a key pair. The prefix indicates the encryption algorithm: `id_rsa` is an older algorithm, `id_ed25519` is newer and recommended. The `.pub` file is your **public key** (safe to share — this is what you upload to GitHub). The file without `.pub` is your **private key** (never share this).
+
+#### Step 2: Generate a New SSH Key
+
+```bash
+ssh-keygen -t ed25519 -C "your.email@company.com"
+```
+
+Press Enter to accept the default file location and optionally set a passphrase.
+
+#### Step 3: Add the Public Key to GitHub
+
+1. Copy your public key to the clipboard:
+   - **Mac:** `pbcopy < ~/.ssh/id_ed25519.pub`
+   - **Windows:** `Get-Content ~/.ssh/id_ed25519.pub | clip`
+2. Go to [GitHub → Settings → SSH and GPG Keys](https://github.com/settings/keys).
+3. Click **New SSH key**, give it a title, paste the key, and click **Add SSH key**.
+
+#### Step 4: Clone the Repository
+
+```bash
+git clone git@github.com:Slalom/so-ai-training-101.git
+```
+
+Then open the cloned folder in VS Code: **File → Open Folder**.
+
+---
+
 ## Prerequisites
 
-Before starting, confirm you have the following:
+Before continuing, confirm you have the following:
 
 - [ ] **VS Code** installed and this lab folder open as your workspace
 - [ ] **GitHub Copilot extension** installed and signed in (`GitHub.copilot`)
