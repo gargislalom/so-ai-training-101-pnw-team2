@@ -244,7 +244,7 @@ If the AI makes any files for you I suggest you ask it to remove them in a follo
 
 ### Suggested Next Steps
 
-- Read: *Pro Git Book* – Chapter 1
+- Read: [*Pro Git Book*](https://git-scm.com/book/en/v2) – Chapter 1
 - Explore Git concepts such as `diff`, `.gitignore`, and undoing changes
 - Practice using Copilot while writing real project code
 - Play around with different prompts to see different structure the AI will create until you find one you like
