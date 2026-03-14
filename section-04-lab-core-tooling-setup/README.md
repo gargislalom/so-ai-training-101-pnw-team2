@@ -189,9 +189,9 @@ git log
 1. Open VS Code.
 2. Click the **Extensions** icon.
 
-### Step 18: Install GitHub Copilot
+### Step 18: Install GitHub Copilot Chat
 
-1. Search for **GitHub Copilot**.
+1. Search for **GitHub Copilot Chat**.
 2. Click **Install**.
 3. Sign in to GitHub when prompted.
 
@@ -239,7 +239,7 @@ If the AI makes any files for you I suggest you ask it to remove them in a follo
 - Installed VS Code
 - Installed and configured Git
 - Practiced core Git commands
-- Installed and activated GitHub Copilot
+- Installed and activated GitHub Copilot Chat
 - Created your initial Context Hub Folder structure
 
 ### Suggested Next Steps
