@@ -65,6 +65,8 @@ section-08-lab-backlog-creation/
 
 **Source document:** All prompts reference a PRD in `context (ingestion)/`. See the **Reference Materials** section above for how to use your own PRD or the provided example.
 
+> **About the pre-generated epics and stories:** The `documentation (output)/` folders already contain completed epics and stories. These are **reference examples only** — they show you the expected format and level of detail. When you generate your own output, save it as a new file rather than overwriting them. Use the existing files for comparison in the "After you run this" steps, not as a starting point to edit.
+
 ---
 
 ## Step 1: Orient Yourself
