@@ -4,7 +4,7 @@
 
 ---
 
-## Phase 1: Internal Discovery (Before Client Conversations)
+## Step 1: Internal Discovery (Before Client Conversations)
 
 ### Check Internal Assets First
 
@@ -32,7 +32,7 @@ Focus on:
 
 **Value**: Go into client meetings more confident, ask better questions, provide more accurate estimates.
 
-## Phase 2: Domain Research & Context Building
+## Step 2: Domain Research & Context Building
 
 ### Understanding the Business Domain
 
@@ -133,7 +133,7 @@ Include follow-up questions for common responses.
 - Combine the most important questions from each into a single prioritized list for your meeting.
 - Aim for 10–15 questions per stakeholder — enough to drive a 45–60 minute conversation without rushing.
 
-## Phase 3: During and After Stakeholder Conversations
+## Step 3: During and After Stakeholder Conversations
 
 ### Real-Time Synthesis
 
@@ -194,7 +194,7 @@ For each conflict, suggest questions to resolve it.
 - Prioritize the conflicts by how much they'd affect scope or architecture.
 - Schedule follow-up questions with the right stakeholders to resolve the most critical conflicts before drafting begins.
 
-## Phase 4: Gap Identification
+## Step 4: Gap Identification
 
 ### Completeness Checking
 
@@ -227,7 +227,7 @@ For each gap, provide specific questions to ask stakeholders.
 - For each gap: either schedule a follow-up question, or note it as an open item in your discovery notes.
 - Don't wait until synthesis to surface gaps — resolve what you can now.
 
-## Phase 5: Building Your PRD Foundation
+## Step 5: Building Your PRD Foundation
 
 ### Creating the Initial Structure
 
