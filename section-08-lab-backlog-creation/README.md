@@ -67,7 +67,7 @@ section-08-lab-backlog-creation/
 
 ---
 
-## Phase 1: Orient Yourself
+## Step 1: Orient Yourself
 
 Before prompting, spend 5 minutes reading your source materials:
 
@@ -85,7 +85,7 @@ Before prompting, spend 5 minutes reading your source materials:
 
 ---
 
-## Phase 2: Generate an Epic Template
+## Step 2: Generate an Epic Template
 
 Start by prompting AI to build a reusable epic template for this program. Grounding the template in the actual PRD ensures it reflects the right compliance and domain requirements.
 
@@ -124,9 +124,9 @@ requirements used.
 
 ---
 
-## Phase 3: Author Epics from the PRD
+## Step 3: Author Epics from the PRD
 
-Pick one or two capability areas from the PRD and generate completed epics. Use the template structure you reviewed in Phase 2.
+Pick one or two capability areas from the PRD and generate completed epics. Use the template structure you reviewed in Step 2.
 
 ### Choose a Capability Area
 
@@ -167,7 +167,7 @@ Close with a reference back to the PRD.
 
 ---
 
-## Phase 4: Generate a Story Template
+## Step 4: Generate a Story Template
 
 Now build a reusable story template tied to this program's personas and compliance requirements.
 
@@ -200,9 +200,9 @@ the originating PRD section when establishing acceptance criteria.
 
 ---
 
-## Phase 5: Author Stories from an Epic
+## Step 5: Author Stories from an Epic
 
-Using the epic you generated in Phase 3, write 35 user stories that implement it.
+Using the epic you generated in Step 3, write 3–5 user stories that implement it.
 
 ### Identify the Personas and Scenarios
 
