@@ -24,6 +24,61 @@ Before starting, confirm you have the following:
 
 ---
 
+## Lab Overview
+
+This lab walks through five sequential phases. Each phase builds on the last — but they can also be used independently as reference prompts when you need them.
+
+| Phase | File | Activity | Time |
+| --- | --- | --- | --- |
+| **1** | [01-discovery.md](01-discovery.md) | Prepare for stakeholder interviews, build domain knowledge, synthesize findings | ~45 min |
+| **2** | [02-synthesis.md](02-synthesis.md) | Transform discovery materials into structured PRD sections | ~45 min |
+| **3** | [03-market-analysis.md](03-market-analysis.md) | Research the competitive landscape, validate requirements against market standards | ~30 min |
+| **4** | [04-risk-analysis.md](04-risk-analysis.md) | Identify risks, develop mitigation strategies, strengthen requirements | ~30 min |
+| **5** | [05-refinement.md](05-refinement.md) | Run quality checks and prepare your PRD for stakeholder approval | ~30 min |
+
+---
+
+## Folder Structure
+
+```text
+section-07-lab-prd-creation/
+├── README.md                    ← You are here
+├── 01-discovery.md              ← Phase 1
+├── 02-synthesis.md              ← Phase 2
+├── 03-market-analysis.md        ← Phase 3
+├── 04-risk-analysis.md          ← Phase 4
+└── 05-refinement.md             ← Phase 5
+
+section-05-lab-core-workflow/
+└── reference (examples)/
+    └── briefs/
+        └── 01-healthcare-portal.md   ← Example product brief (used throughout this lab)
+```
+
+---
+
+## Why This Workflow Matters
+
+### Traditional PRD Timeline: 4–6 Weeks
+
+- Weeks 1–2: Discovery and research
+- Weeks 3–4: Document drafting
+- Week 5: Review and rework
+- Week 6: Final approval
+
+### AI-Accelerated Timeline: ~2 Weeks
+
+- Days 1–5: Discovery (with AI preparation and real-time synthesis)
+- Days 3–6: Market analysis (can run in parallel)
+- Days 6–8: Synthesis and structuring
+- Days 7–9: Risk analysis (can run in parallel)
+- Days 9–10: Refinement and quality checks
+- Day 11+: Stakeholder review and approval
+
+The time savings come not from cutting corners — they come from AI handling research, synthesis, and gap detection so you can focus on stakeholder engagement and strategic decisions.
+
+---
+
 ## Reference Materials
 
 This lab uses a **healthcare patient portal** as the running example. A pre-built product brief is included as a reference to ground your prompts and give the AI concrete context to work from.
@@ -223,61 +278,6 @@ or a drift that needs to be reconciled.
 Keep a single file (e.g., `decisions.md`) alongside your phase outputs that captures locked requirements and key decisions. Update it at the end of each phase and reference it at the start of the next.
 
 > This is another reason the Git commit hygiene above matters — your commit history is a lightweight audit trail that lets you spot when and where a requirement changed.
-
----
-
-## Lab Overview
-
-This lab walks through five sequential phases. Each phase builds on the last — but they can also be used independently as reference prompts when you need them.
-
-| Phase | File | Activity | Time |
-| --- | --- | --- | --- |
-| **1** | [01-discovery.md](01-discovery.md) | Prepare for stakeholder interviews, build domain knowledge, synthesize findings | ~45 min |
-| **2** | [02-synthesis.md](02-synthesis.md) | Transform discovery materials into structured PRD sections | ~45 min |
-| **3** | [03-market-analysis.md](03-market-analysis.md) | Research the competitive landscape, validate requirements against market standards | ~30 min |
-| **4** | [04-risk-analysis.md](04-risk-analysis.md) | Identify risks, develop mitigation strategies, strengthen requirements | ~30 min |
-| **5** | [05-refinement.md](05-refinement.md) | Run quality checks and prepare your PRD for stakeholder approval | ~30 min |
-
----
-
-## Folder Structure
-
-```text
-section-07-lab-prd-creation/
-├── README.md                    ← You are here
-├── 01-discovery.md              ← Phase 1
-├── 02-synthesis.md              ← Phase 2
-├── 03-market-analysis.md        ← Phase 3
-├── 04-risk-analysis.md          ← Phase 4
-└── 05-refinement.md             ← Phase 5
-
-section-05-lab-core-workflow/
-└── reference (examples)/
-    └── briefs/
-        └── 01-healthcare-portal.md   ← Example product brief (used throughout this lab)
-```
-
----
-
-## Why This Workflow Matters
-
-### Traditional PRD Timeline: 4–6 Weeks
-
-- Weeks 1–2: Discovery and research
-- Weeks 3–4: Document drafting
-- Week 5: Review and rework
-- Week 6: Final approval
-
-### AI-Accelerated Timeline: ~2 Weeks
-
-- Days 1–5: Discovery (with AI preparation and real-time synthesis)
-- Days 3–6: Market analysis (can run in parallel)
-- Days 6–8: Synthesis and structuring
-- Days 7–9: Risk analysis (can run in parallel)
-- Days 9–10: Refinement and quality checks
-- Day 11+: Stakeholder review and approval
-
-The time savings come not from cutting corners — they come from AI handling research, synthesis, and gap detection so you can focus on stakeholder engagement and strategic decisions.
 
 ---
 
