@@ -5,7 +5,7 @@
 
 ---
 
-## Step 1: Create a New Agent (~2 minutes)
+## Step 1: Create a New Agent
 
 1. Open **Microsoft Teams**.
 2. Click **Copilot** in the left navigation menu.
