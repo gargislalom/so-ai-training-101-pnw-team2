@@ -14,7 +14,8 @@
 4. In the Agent Builder, navigate to the **Configure** tab.
 5. In the **Name** field, enter:
    > `[Your Product Name] Assistant`
-   *(e.g., "My Product Assistant")*
+   *(e.g., "Slack Assistant")*
+   > **Note:** This lab uses Slack as the example product — a Slack FAQ document is provided for you to upload in Step 3. This same approach works for any product, as long as you have a document (FAQ, user guide, etc.) you can reference.
 6. In the **Description** field, add a short summary of what your agent does.
    > Example: *"An agent that answers simple FAQ questions about my product."*
 
