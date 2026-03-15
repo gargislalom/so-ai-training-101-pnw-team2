@@ -285,4 +285,4 @@ Before moving on to Phase 2, consider:
 
 ---
 
-**Next:** [Phase 2 — Synthesis](synthesis.md)
+**Next:** [Phase 2 — Synthesis](02-synthesis.md)

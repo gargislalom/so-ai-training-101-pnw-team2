@@ -388,4 +388,4 @@ Before moving on, review your drafted PRD outline:
 
 ---
 
-**Next:** [Phase 3 — Market & Competitive Analysis](market-analysis.md)
+**Next:** [Phase 3 — Market & Competitive Analysis](03-market-analysis.md)
