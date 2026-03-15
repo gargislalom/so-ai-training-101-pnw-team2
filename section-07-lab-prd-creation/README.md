@@ -81,16 +81,20 @@ The time savings come not from cutting corners — they come from AI handling re
 
 ## Reference Materials
 
-This lab uses a **healthcare patient portal** as the running example. A pre-built product brief is included as a reference to ground your prompts and give the AI concrete context to work from.
+The prompts in this lab work with **any product or domain** — and they work best when grounded in something real. Before you start, choose your scenario:
 
-> **Reference file:** [01-healthcare-portal.md](../section-05-lab-core-workflow/reference%20(examples)/briefs/01-healthcare-portal.md)
+**Option A — Use your own project (recommended)**
+Bring a current or recent client engagement, an internal product initiative, or a side project you're familiar with. Even rough notes, a problem statement, or a one-page brief is enough to get started. Working from real context will make this lab significantly more valuable.
 
-**How to use it:**
-- Skim the file before starting Phase 1 so you understand the scenario
-- When a prompt says `[paste your context here]`, paste relevant sections from this file
-- In GitHub Copilot Chat, you can drag the file into the chat or use `#file:` to reference it directly
+**Option B — Use the provided example**
+A pre-built healthcare patient portal product brief is included if you don't have a project handy or want a consistent reference to follow the examples in each phase file.
 
-If you have your own product or project, you can substitute your own materials at any point — the prompts in this lab are designed to work with any domain.
+> **Example file:** [01-healthcare-portal.md](../section-05-lab-core-workflow/reference%20(examples)/briefs/01-healthcare-portal.md)
+
+**How to attach your materials in GitHub Copilot Chat:**
+- Type `#file:` and select your file, or drag it into the chat window
+- For notes or documents outside the workspace, paste the relevant content directly into the prompt
+- When a prompt says `[paste your context here]`, that's the cue to add your materials
 
 ---
 
