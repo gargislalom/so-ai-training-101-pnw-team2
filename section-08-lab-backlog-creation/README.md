@@ -12,6 +12,28 @@
 
 ---
 
+## Reference Materials
+
+All prompts in this lab reference a source PRD to generate grounded, traceable backlog artifacts. Before you start, choose your starting point:
+
+**Option A — Use your own PRD (recommended)**
+If you completed Section 07 or have an existing PRD from a client project, use that. Copy or reference it in the `context (ingestion)/` folder. Working from your own material will produce output you can actually use.
+
+**Option B — Use the provided example**
+A complete medical device support agent PRD is included in the lab files:
+
+> **Example PRD:** `context (ingestion)/medical-device-support-agent-prd.md`
+
+This document covers a regulated healthcare AI system with detailed personas, functional requirements, compliance constraints, and success metrics. It's a solid example to follow if you don't have your own PRD yet.
+
+> **Note:** If you're using Option B, be aware there are intentional gaps in the discovery data — the same gaps you'd encounter on a real project. The prompts in this lab are designed to help you work through them, not around them.
+
+**How to attach your PRD in GitHub Copilot Chat:**
+- Type `#file:` and select your PRD file, or drag it into the chat window
+- Every prompt in this lab includes a file path reference — replace it with your own path if using Option A
+
+---
+
 ## What You Will Build
 
 By the end of this lab, you will have practiced generating:
@@ -41,21 +63,24 @@ section-08-lab-backlog-creation/
          story-*.md                 <- Example completed stories
 ```
 
-**Source document:** All prompts in this lab reference `context (ingestion)/medical-device-support-agent-prd.md`. Open it before you start so you know what's in it.
+**Source document:** All prompts reference a PRD in `context (ingestion)/`. See the **Reference Materials** section above for how to use your own PRD or the provided example.
 
 ---
 
 ## Phase 1: Orient Yourself
 
-Before prompting, spend 5 minutes reading:
+Before prompting, spend 5 minutes reading your source materials:
 
-1. The **Executive Summary** and **Section 1.6 Success Criteria** in the PRD — these define what the backlog needs to accomplish.
-2. One completed epic (`documentation (output)/epics/epic-information-retrieval-rag.md`) — notice the YAML frontmatter, the OKRs, and the acceptance criteria format.
-3. One completed story (`documentation (output)/stories/story-search-by-product-name.md`) — notice how it links back to its parent epic and uses the `As a <persona>, I can <action> so that <benefit>` format.
+1. **Your PRD** — find the executive summary and any section covering success criteria, goals, or business objectives. These define what the backlog needs to accomplish.
+   - *Using the example?* Read the **Executive Summary** and **Section 1.6 Success Criteria** in `context (ingestion)/medical-device-support-agent-prd.md`.
+
+2. **One completed epic** (`documentation (output)/epics/epic-information-retrieval-rag.md`) — notice the YAML frontmatter, the OKRs, and the acceptance criteria format. This shows the level of detail expected regardless of which PRD you're working from.
+
+3. **One completed story** (`documentation (output)/stories/story-search-by-product-name.md`) — notice how it links back to its parent epic and uses the `As a <persona>, I can <action> so that <benefit>` format.
 
 **After you do this:**
 
-- You should be able to name 2–3 capability areas from the PRD (e.g., information retrieval, safety and compliance, escalation).
+- You should be able to name 2–3 capability areas from your PRD (e.g., information retrieval, safety and compliance, escalation).
 - Note which personas appear most often — they will anchor your stories.
 
 ---
@@ -235,7 +260,3 @@ Before moving on, consider:
 ---
 
 **Next:** [Section 09 — Creating a Skill](../section-09-lab-create-skill/README.md)
-
----
-
-**Next:** [Section 09  Creating a Skill](../section-09-lab-create-skill/README.md)
