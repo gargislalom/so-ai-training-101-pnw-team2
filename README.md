@@ -163,8 +163,8 @@ Each lab builds on the previous:
 ## 🚀 How to Use This Training
 
 1. **Complete labs sequentially** — each builds on prior knowledge
-2. **Use the provided examples** — reference materials match your learning objectives
-3. **Apply to a real project** — the curriculum is designed around the Mary's Place nonprofit case study
+2. **Use the provided examples** — each lab includes reference materials to follow if you don't have your own project
+3. **Apply to a real project** — every lab supports bringing your own materials; working from real context produces more useful output
 4. **Create artifacts you'll use** — each lab produces deliverables for your actual product work
 5. **Build skills the team can share** — the final lab creates templates and workflows for your whole team
 
