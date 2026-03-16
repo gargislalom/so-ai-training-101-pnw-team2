@@ -56,7 +56,28 @@ You don't need to read the transcript yourself. That's what we're building tools
 
 You've used saved prompts — slash commands in Copilot or Claude Code that store a reusable instruction. Skills take that idea further. A skill is a **packaged workflow** — not just instructions, but also the reference material, templates, and supporting code the AI needs to do the job well.
 
-A skill is a folder:
+### Skill vs. Agent — When to Use Which
+
+You built an agent in Section 06. Skills and agents solve different problems, and knowing when to reach for each one saves time:
+
+| | Skill | Agent |
+|---|---|---|
+| **What it is** | A reusable workflow packaged into a folder the AI reads | A configured AI assistant with a persona, knowledge base, and fixed instructions |
+| **Lives in** | Your repo (`.github/skills/`, etc.) | A platform (Copilot Studio, ChatGPT, etc.) |
+| **Best for** | Repeatable tasks within a project — brief writing, PRD reviews, story generation | Always-on assistants — FAQ bots, support helpers, onboarding guides |
+| **Triggered by** | Describing what you need in your AI coding assistant | Users opening and chatting with the agent |
+| **Context** | Reads your actual project files | Works from uploaded documents or URLs |
+| **Iteration** | You refine the skill file in code | You update instructions and knowledge in the platform UI |
+
+**Use a skill when** the task is part of a workflow you control — something you run against your own files, on demand, as part of how you work.
+
+**Use an agent when** you want to publish a persistent assistant for others to interact with — something that runs independently of your local environment.
+
+In practice, they're complementary. You might use a skill to generate a product brief, then feed that brief to an agent that helps stakeholders ask questions about it.
+
+---
+
+### How a Skill Works
 
 ```text
 my-skill/
