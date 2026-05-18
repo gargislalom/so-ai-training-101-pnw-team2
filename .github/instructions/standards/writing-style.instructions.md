@@ -1,0 +1,65 @@
+---
+applyTo: "**"
+---
+
+# Guidelines: Avoiding AI-Generated Writing Patterns
+
+Begin with a concise checklist (3-7 bullets) of what you will do before reviewing or editing documentation; keep items conceptual, not implementation-level. After each significant review or content edit, validate that all mandatory rules and standards have been met and proceed or revise as needed if validation fails.
+
+## Overview
+- Applies to all documentation, READMEs, blog posts, and technical prose
+- Enforced when writing, editing, or reviewing content
+- Maintains clarity, substance, and human-quality standards
+
+## Writing Standards
+- Eliminate summary sentences that lack new or substantive content
+- Vary sentence lengths naturally to improve flow and emphasis
+- Align sentence subjects tightly with the core topic of the sentence
+- Offer specific examples and detailed references instead of general statements
+- Define all technical terms on their first occurrence
+- Restrict use of demonstrative pronouns (this, that, these, those) to cases with clear, immediate antecedents
+- Ensure each paragraph contains over 60% meaningful, relevant information
+- Replace filler or generic phrasing with concrete insights
+
+## Illustrative Examples
+
+<example>
+**Good: Varied rhythm and precise subjects:**
+We just launched a new conversational AI feature. It answers user questions directly, using session context for relevance. The process involves searching help articles, scoring them with a custom ranking system, selecting the top result, and referencing it in a fine-tuned language model—all within 300ms using caching and optimized prompt pipelines.
+</example>
+
+<example type="invalid">
+**Bad: Monotonous structure and imprecise subjects:**
+We recently launched a conversational AI feature that lets users ask questions in plain English and get answers based on session history. The system searches help articles, ranks them, and uses a language model to generate responses. Weeks were spent optimizing every step for low latency, including caching and prompt tuning.
+</example>
+
+<example>
+**Good: Specific detail and substantive information:**
+Vector databases store embeddings—mathematical objects representing meaning in multidimensional space. Unlike keyword search, they retrieve results by semantic similarity, not just text overlap.
+</example>
+
+<example type="invalid">
+**Bad: Uninformative summary statement:**
+Vector databases are useful for modern applications. By following these principles, you can achieve better search performance.
+</example>
+
+## Mandatory Rules
+
+<critical>
+- NEVER use em dashes (—); use hyphens (-) instead
+- NEVER use parallel sentence constructions such as "it's not just X, it's Y"
+- NEVER finish a paragraph with an empty or redundant conclusion
+- NEVER use demonstrative pronouns without a clear, recent antecedent
+- NEVER write sentences where all clauses are of identical length
+- ALWAYS define technical terms on first mention
+- ALWAYS support claims with specific examples—avoid vague references to "experts" or unspecified "studies"
+- ALWAYS add new, non-obvious information in each paragraph
+- NEVER invent technical jargon or terms; verify all terminology
+- ALWAYS match sentence subjects to what the sentence describes
+- NEVER use bullet points where narrative or logical flow is required
+- ONLY use bullets for lists of parallel facts or options that do not depend on context
+- Use paragraphs for anecdotes, sequences, or cause-and-effect moments
+- Maintain a high information-to-length ratio for reader value
+- NEVER use emojis unless explicitly asked
+- Moderate positive/negative tone—avoid exaggerated enthusiasm in statements and feedback
+</critical>
